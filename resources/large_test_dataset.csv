@@ -1,0 +1,926 @@
+id,first_name,last_name,company,email,department,bio,tags,salary,rating,notes,hire_date
+1,Dana,Smith,Initech,dana.smith1@example.com,Operations,Previously worked at three different startups.,"senior,part-time",57171.44,2.7,Last review cycle: Q1,2016-04-08
+2,Quinn,Andersen,Hooli,quinn.andersen2@example.com,Engineering,Previously worked at three different startups.,"contractor,night-shift,on-site,intern",166702.04,4.0,Last review cycle: Q2,2021-06-09
+3,Eve,Muller,Globex,eve.muller3@example.com,Support,Enjoys hiking and woodworking on weekends.,"senior,lead,part-time,on-site",82032.92,1.2,Last review cycle: Q4,2023-02-13
+4,Carlos,Rossi,Stark Industries,carlos.rossi4@example.com,Operations,,"certified,contractor,senior",51415.41,1.9,Last review cycle: Q3,2016-04-28
+5,Dana,Silva,Soylent,dana.silva5@example.com,Operations,"The report was marked ""final"" three times.","junior,lead,part-time",74330.98,2.1,Last review cycle: Q1,2024-11-06
+6,Rosa,Ivanov,Initech,rosa.ivanov6@example.com,Finance,Runs the internal book club.,"on-site,part-time,contractor,lead",90399.58,4.1,Last review cycle: Q1,2018-01-26
+7,Kira,Silva,Globex,kira.silva7@example.com,Operations,Previously worked at three different startups.,"contractor,night-shift,intern",168855.64,3.6,Last review cycle: Q2,2019-03-08
+8,Rosa,Rossi,Stark Industries,rosa.rossi8@example.com,Operations,,"certified,intern,lead,senior",184625.61,1.6,Last review cycle: Q4,2016-01-28
+9,Dana,Garcia,"Rivera, Diaz, LLC",dana.garcia9@example.com,Marketing,,intern,98426.70,5.0,Last review cycle: Q3,2023-01-22
+10,Dana,Wong,Stark Industries,dana.wong10@example.com,Operations,Fluent in four languages.,on-site,105867.14,2.8,Last review cycle: Q3,2023-03-17
+11,Dana,Yamada,Stark Industries,dana.yamada11@example.com,Operations,,"junior,lead",-4050.04,3.2,Last review cycle: Q1,2024-06-16
+12,Alice,Nguyen,Umbrella Corp,alice.nguyen12@example.com,Support,Previously worked at three different startups.,contractor,167921.34,4.8,Last review cycle: Q1,2022-02-25
+13,Rosa,Diallo,Initech,rosa.diallo13@example.com,Marketing,"The report was marked ""final"" three times.","part-time,junior,on-site,night-shift",167140.63,2.7,Last review cycle: Q2,2023-12-23
+14,Grace,Ivanov,Soylent,grace.ivanov14@example.com,Operations,Fluent in four languages.,"part-time,night-shift,senior,certified",76457.63,2.4,Last review cycle: Q2,2024-04-01
+15,Carlos,Ivanov,Initech,carlos.ivanov15@example.com,Engineering,Enjoys hiking and woodworking on weekends.,lead,54920.03,2.0,"Flagged for review, see ticket #15, priority ""high""",2022-04-18
+16,Eve,Ivanov,Initech,eve.ivanov16@example.com,Research,Runs the internal book club.,"contractor,senior,part-time,lead",105347.17,2.7,Last review cycle: Q4,2015-11-21
+17,Dana,Smith,Stark Industries,dana.smith17@example.com,Legal,Fluent in four languages.,contractor,71822.61,,Last review cycle: Q4,2017-07-06
+18,Ines,Patel,"Smith, Jones & Co.",ines.patel18@example.com,Finance,Runs the internal book club.,remote,136300.29,3.2,Last review cycle: Q1,2016-04-06
+19,Noah,Patel,Initech,noah.patel19@example.com,Research,Runs the internal book club.,junior,98056.24,4.9,Last review cycle: Q3,2022-05-14
+20,Rosa,Wong,Initech,rosa.wong20@example.com,Research,"Joined as an intern.
+Promoted after one year.
+Now leads the team.","contractor,remote,part-time",149716.58,1.2,Last review cycle: Q4,2023-09-06
+21,Bob,Rossi,Initech,bob.rossi21@example.com,Sales,Enjoys hiking and woodworking on weekends.,contractor,101528.58,4.8,Last review cycle: Q2,2024-10-02
+22,Tessa,Nguyen,Stark Industries,tessa.nguyen22@example.com,Legal,,"on-site,contractor,lead",-1954.74,2.6,Last review cycle: Q3,2022-06-25
+23,Carlos,Smith,Hooli,carlos.smith23@example.com,Research,,senior,120268.82,3.0,,2017-06-03
+24,Hiro,Johnson,Initech,hiro.johnson24@example.com,Operations,Runs the internal book club.,"certified,part-time,remote",138500.85,3.2,Last review cycle: Q1,2017-05-04
+25,Dana,Ivanov,Umbrella Corp,dana.ivanov25@example.com,Marketing,"His nickname is ""The Closer"" on the sales team.","lead,contractor",141249.60,4.4,Last review cycle: Q4,2019-01-03
+26,Noah,Yamada,Globex,noah.yamada26@example.com,Operations,Enjoys hiking and woodworking on weekends.,"junior,on-site,certified",148772.33,3.2,Last review cycle: Q4,2023-01-04
+27,Carlos,Ivanov,"Smith, Jones & Co.",carlos.ivanov27@example.com,Marketing,Fluent in four languages.,"intern,junior",50856.04,2.5,Last review cycle: Q1,2020-04-22
+28,Hiro,Wong,Umbrella Corp,hiro.wong28@example.com,Sales,,"certified,junior,contractor,intern",67750.25,4.2,Last review cycle: Q2,2021-01-06
+29,Kira,Diallo,Stark Industries,kira.diallo29@example.com,Legal,Previously worked at three different startups.,"junior,senior,intern",167103.35,4.4,Last review cycle: Q2,2018-08-12
+30,Jamal,Yamada,Initech,jamal.yamada30@example.com,Finance,Enjoys hiking and woodworking on weekends.,"intern,lead",84004.43,1.3,"Flagged for review, see ticket #30, priority ""high""",2019-06-21
+31,Quinn,Silva,Globex,quinn.silva31@example.com,Support,Enjoys hiking and woodworking on weekends.,"junior,on-site,remote",60176.36,2.7,Last review cycle: Q3,2021-10-17
+32,Dana,Silva,Umbrella Corp,dana.silva32@example.com,Finance,Enjoys hiking and woodworking on weekends.,"remote,part-time,contractor,junior",105381.64,4.8,Last review cycle: Q3,2024-06-22
+33,Dana,Ivanov,Hooli,dana.ivanov33@example.com,Operations,"His nickname is ""The Closer"" on the sales team.","lead,intern,on-site,night-shift",-1509.15,2.7,Last review cycle: Q4,2017-10-19
+34,Jamal,Silva,Umbrella Corp,jamal.silva34@example.com,Engineering,Fluent in four languages.,"intern,lead",110098.35,,Last review cycle: Q4,2018-09-16
+35,Farhan,Wong,Umbrella Corp,farhan.wong35@example.com,Sales,,"senior,contractor,on-site",76449.69,1.8,Last review cycle: Q1,2015-04-16
+36,Tessa,Yamada,"Rivera, Diaz, LLC",tessa.yamada36@example.com,Sales,Runs the internal book club.,"intern,night-shift",100951.40,1.6,Last review cycle: Q1,2016-07-08
+37,Farhan,Diallo,Globex,farhan.diallo37@example.com,Research,,"senior,night-shift",2.07e-5,3.7,Last review cycle: Q3,2022-10-27
+38,Quinn,Silva,Initech,quinn.silva38@example.com,Research,Runs the internal book club.,"on-site,contractor,certified,intern",153874.48,2.9,Last review cycle: Q2,2019-08-03
+39,Jamal,Muller,Umbrella Corp,jamal.muller39@example.com,Operations,Fluent in four languages.,junior,66116.29,2.5,Last review cycle: Q2,2018-02-14
+40,Noah,Johnson,Soylent,noah.johnson40@example.com,Research,"Joined as an intern.
+Promoted after one year.
+Now leads the team.","intern,certified",171677.39,3.3,Last review cycle: Q1,2024-07-16
+41,Alice,Johnson,Soylent,alice.johnson41@example.com,Operations,Runs the internal book club.,"night-shift,contractor",83210.94,2.9,Last review cycle: Q4,2020-11-22
+42,Maya,Ivanov,Soylent,maya.ivanov42@example.com,Marketing,Previously worked at three different startups.,intern,127864.99,3.7,Last review cycle: Q1,2021-03-28
+43,Omar,Garcia,Umbrella Corp,omar.garcia43@example.com,Engineering,Runs the internal book club.,"contractor,night-shift,lead",92250.08,4.5,Last review cycle: Q3,2021-05-27
+44,Carlos,Patel,Stark Industries,carlos.patel44@example.com,Engineering,,lead,-1896.89,1.3,Last review cycle: Q1,2015-04-07
+45,Alice,Andersen,"Acme, Inc.",alice.andersen45@example.com,Marketing,"She said ""just ship it"" during standup.","senior,contractor,night-shift,lead",80874.12,2.5,"Flagged for review, see ticket #45, priority ""high""",2024-10-24
+46,Dana,Diallo,Umbrella Corp,dana.diallo46@example.com,Marketing,Enjoys hiking and woodworking on weekends.,on-site,125611.54,4.6,,2021-07-23
+47,Grace,Nguyen,Globex,grace.nguyen47@example.com,Finance,Fluent in four languages.,certified,154568.95,2.4,Last review cycle: Q4,2020-02-17
+48,Kira,Smith,Soylent,kira.smith48@example.com,Legal,Enjoys hiking and woodworking on weekends.,"lead,night-shift,junior,contractor",69659.17,3.1,Last review cycle: Q3,2024-09-25
+49,Priya,Patel,Stark Industries,priya.patel49@example.com,Legal,,"lead,contractor,senior",84049.95,2.8,Last review cycle: Q4,2024-10-22
+50,Maya,Johnson,Soylent,maya.johnson50@example.com,Engineering,Fluent in four languages.,"night-shift,contractor",94675.50,2.0,Last review cycle: Q3,2024-12-09
+51,Rosa,Smith,Globex,rosa.smith51@example.com,Finance,Previously worked at three different startups.,"night-shift,part-time,contractor,lead",111653.04,,Last review cycle: Q4,2022-01-03
+52,Jamal,Muller,Stark Industries,jamal.muller52@example.com,Legal,Previously worked at three different startups.,"certified,lead,night-shift",122486.21,2.4,Last review cycle: Q3,2020-12-15
+53,Ines,Kim,Initech,ines.kim53@example.com,Operations,"She said ""just ship it"" during standup.","lead,senior",149003.35,4.8,Last review cycle: Q2,2018-04-24
+54,Priya,Kim,"Smith, Jones & Co.",priya.kim54@example.com,Operations,Previously worked at three different startups.,"contractor,lead,junior",87317.46,3.8,Last review cycle: Q2,2019-01-02
+55,Rosa,Kim,Stark Industries,rosa.kim55@example.com,Marketing,Runs the internal book club.,remote,-3296.26,2.9,Last review cycle: Q4,2020-03-02
+56,Ines,Yamada,Globex,ines.yamada56@example.com,Research,Enjoys hiking and woodworking on weekends.,"night-shift,senior,remote,part-time",65887.66,3.3,Last review cycle: Q3,2016-04-04
+57,Rosa,Diallo,Hooli,rosa.diallo57@example.com,Legal,,"part-time,intern",108072.03,2.8,Last review cycle: Q4,2019-10-20
+58,Bob,Andersen,Initech,bob.andersen58@example.com,Sales,Previously worked at three different startups.,"senior,junior,contractor",69333.90,1.3,Last review cycle: Q1,2021-08-23
+59,Tessa,Patel,Globex,tessa.patel59@example.com,Operations,Previously worked at three different startups.,"on-site,night-shift,senior",141233.89,4.7,Last review cycle: Q2,2021-02-18
+60,Hiro,Wong,Umbrella Corp,hiro.wong60@example.com,Marketing,"Joined as an intern.
+Promoted after one year.
+Now leads the team.",remote,68229.19,2.2,"Flagged for review, see ticket #60, priority ""high""",2024-05-15
+61,Dana,Patel,Stark Industries,dana.patel61@example.com,Operations,Runs the internal book club.,"part-time,certified,night-shift",106286.24,3.4,Last review cycle: Q4,2020-10-09
+62,Alice,Nguyen,Stark Industries,alice.nguyen62@example.com,Finance,,on-site,125674.58,4.1,Last review cycle: Q2,2022-09-21
+63,Omar,Kim,"Rivera, Diaz, LLC",omar.kim63@example.com,Marketing,Runs the internal book club.,night-shift,93714.55,2.3,Last review cycle: Q1,2017-06-14
+64,Priya,Kim,Hooli,priya.kim64@example.com,Legal,Enjoys hiking and woodworking on weekends.,"senior,lead,on-site,junior",61229.02,4.1,Last review cycle: Q1,2023-08-14
+65,Bob,Muller,Hooli,bob.muller65@example.com,Support,"His nickname is ""The Closer"" on the sales team.","remote,contractor,on-site,night-shift",63341.85,2.2,Last review cycle: Q4,2016-01-21
+66,Tessa,Diallo,Stark Industries,tessa.diallo66@example.com,Finance,Previously worked at three different startups.,"part-time,remote,intern",-1372.84,5.0,Last review cycle: Q1,2022-02-21
+67,Eve,Patel,Hooli,eve.patel67@example.com,Operations,Fluent in four languages.,"night-shift,certified,contractor,part-time",122177.11,2.5,Last review cycle: Q2,2016-05-25
+68,Noah,Johnson,Globex,noah.johnson68@example.com,Operations,Fluent in four languages.,"certified,night-shift,junior",107516.64,,Last review cycle: Q4,2020-06-18
+69,Rosa,Silva,Umbrella Corp,rosa.silva69@example.com,Research,Previously worked at three different startups.,"certified,intern",77698.74,4.1,,2015-06-24
+70,Priya,Ivanov,Soylent,priya.ivanov70@example.com,Legal,Previously worked at three different startups.,"remote,junior,lead,intern",59051.04,4.4,Last review cycle: Q1,2023-08-01
+71,Eve,Silva,Globex,eve.silva71@example.com,Marketing,Runs the internal book club.,"lead,intern,senior",164247.14,4.4,Last review cycle: Q4,2020-11-23
+72,Priya,Yamada,"Smith, Jones & Co.",priya.yamada72@example.com,Engineering,Previously worked at three different startups.,"contractor,senior,intern",181967.28,4.0,Last review cycle: Q1,2022-03-23
+73,Jamal,Smith,Umbrella Corp,jamal.smith73@example.com,Engineering,"She said ""just ship it"" during standup.","lead,certified,intern",65379.77,3.1,Last review cycle: Q2,2017-03-03
+74,Tessa,Yamada,Hooli,tessa.yamada74@example.com,Legal,Previously worked at three different startups.,"certified,junior,contractor,night-shift",6.1e-5,2.0,Last review cycle: Q1,2022-05-22
+75,Rosa,Garcia,Soylent,rosa.garcia75@example.com,Sales,Fluent in four languages.,"intern,on-site,night-shift",163342.55,1.8,"Flagged for review, see ticket #75, priority ""high""",2021-08-04
+76,Hiro,Silva,Hooli,hiro.silva76@example.com,Support,Fluent in four languages.,"remote,intern,on-site",46133.72,4.5,Last review cycle: Q1,2024-12-16
+77,Jamal,Diallo,Hooli,jamal.diallo77@example.com,Finance,Fluent in four languages.,"contractor,on-site",-3711.06,3.9,Last review cycle: Q2,2016-11-21
+78,Bob,Kim,Globex,bob.kim78@example.com,Research,,"junior,senior,on-site",90740.68,2.7,Last review cycle: Q2,2017-09-12
+79,Quinn,Rossi,Initech,quinn.rossi79@example.com,Operations,Fluent in four languages.,"on-site,lead,senior,contractor",179805.06,1.6,Last review cycle: Q2,2021-09-12
+80,Carlos,Diallo,Globex,carlos.diallo80@example.com,Legal,"Relocated from the Austin office.
+Specializes in distributed systems.",night-shift,96601.99,4.0,Last review cycle: Q3,2024-07-27
+81,Liu,Nguyen,"Rivera, Diaz, LLC",liu.nguyen81@example.com,Finance,Enjoys hiking and woodworking on weekends.,"certified,contractor,senior",133956.55,2.9,Last review cycle: Q3,2021-02-05
+82,Bob,Smith,Soylent,bob.smith82@example.com,Operations,Enjoys hiking and woodworking on weekends.,contractor,169216.30,1.5,Last review cycle: Q4,2020-11-24
+83,Rosa,Silva,Soylent,rosa.silva83@example.com,Marketing,Enjoys hiking and woodworking on weekends.,"certified,intern,on-site,remote",141639.29,1.9,Last review cycle: Q4,2018-06-04
+84,Liu,Rossi,Globex,liu.rossi84@example.com,Support,Runs the internal book club.,"contractor,senior,night-shift",57834.28,1.8,Last review cycle: Q1,2015-06-08
+85,Eve,Diallo,Globex,eve.diallo85@example.com,Finance,"The report was marked ""final"" three times.","certified,contractor",158827.42,,Last review cycle: Q2,2020-03-26
+86,Tessa,Smith,Initech,tessa.smith86@example.com,Operations,Previously worked at three different startups.,"junior,senior,remote",63452.45,2.4,Last review cycle: Q2,2024-06-01
+87,Farhan,Kim,Initech,farhan.kim87@example.com,Engineering,Runs the internal book club.,senior,111674.44,4.1,Last review cycle: Q1,2022-09-08
+88,Tessa,Smith,Soylent,tessa.smith88@example.com,Operations,Enjoys hiking and woodworking on weekends.,night-shift,-4389.19,2.7,Last review cycle: Q1,2022-12-15
+89,Carlos,Nguyen,Hooli,carlos.nguyen89@example.com,Support,Previously worked at three different startups.,junior,83502.24,3.5,Last review cycle: Q3,2021-10-17
+90,Jamal,Patel,"Smith, Jones & Co.",jamal.patel90@example.com,Legal,Enjoys hiking and woodworking on weekends.,"intern,night-shift",169332.74,2.7,"Flagged for review, see ticket #90, priority ""high""",2022-07-14
+91,Dana,Johnson,Umbrella Corp,dana.johnson91@example.com,Legal,Fluent in four languages.,"junior,night-shift,senior",57771.47,1.3,Last review cycle: Q4,2016-12-24
+92,Liu,Diallo,Hooli,liu.diallo92@example.com,Marketing,Enjoys hiking and woodworking on weekends.,"senior,intern,lead",167305.03,4.8,,2021-12-02
+93,Jamal,Andersen,Umbrella Corp,jamal.andersen93@example.com,Operations,"She said ""just ship it"" during standup.","junior,night-shift",76394.28,1.4,Last review cycle: Q3,2016-05-19
+94,Hiro,Diallo,Hooli,hiro.diallo94@example.com,Legal,,certified,175071.80,4.3,Last review cycle: Q3,2015-03-09
+95,Jamal,Johnson,Globex,jamal.johnson95@example.com,Support,Previously worked at three different startups.,"certified,intern",54741.96,4.0,Last review cycle: Q1,2016-12-17
+96,Grace,Silva,Soylent,grace.silva96@example.com,Legal,Fluent in four languages.,"lead,on-site",146023.44,4.1,Last review cycle: Q1,2015-03-06
+97,Tessa,Smith,Umbrella Corp,tessa.smith97@example.com,Sales,Runs the internal book club.,"night-shift,certified,intern,junior",75179.66,3.0,Last review cycle: Q3,2021-02-10
+98,Sam,Patel,Globex,sam.patel98@example.com,Operations,Previously worked at three different startups.,"certified,remote,part-time,senior",87198.71,1.8,Last review cycle: Q2,2019-05-11
+99,Dana,Smith,"Rivera, Diaz, LLC",dana.smith99@example.com,Research,Previously worked at three different startups.,"intern,part-time",-3814.69,3.0,Last review cycle: Q3,2016-07-28
+100,Bob,Silva,Soylent,bob.silva100@example.com,Engineering,"Joined as an intern.
+Promoted after one year.
+Now leads the team.","certified,intern,part-time",144329.85,2.7,Last review cycle: Q1,2021-01-11
+101,Farhan,Diallo,Stark Industries,farhan.diallo101@example.com,Research,Fluent in four languages.,intern,163227.81,2.0,Last review cycle: Q4,2023-02-13
+102,Jamal,Ivanov,Initech,jamal.ivanov102@example.com,Support,Fluent in four languages.,"senior,part-time",133651.45,,Last review cycle: Q2,2020-06-24
+103,Eve,Muller,Initech,eve.muller103@example.com,Sales,Fluent in four languages.,"junior,certified",151430.14,3.6,Last review cycle: Q2,2022-08-25
+104,Sam,Diallo,Stark Industries,sam.diallo104@example.com,Research,,"lead,junior,night-shift",54560.08,2.8,Last review cycle: Q3,2019-10-02
+105,Liu,Rossi,Umbrella Corp,liu.rossi105@example.com,Sales,"His nickname is ""The Closer"" on the sales team.","remote,certified,lead,intern",85190.78,3.6,"Flagged for review, see ticket #105, priority ""high""",2016-10-20
+106,Quinn,Silva,Hooli,quinn.silva106@example.com,Research,,night-shift,172266.99,3.3,Last review cycle: Q2,2020-10-16
+107,Quinn,Garcia,Soylent,quinn.garcia107@example.com,Engineering,Enjoys hiking and woodworking on weekends.,"senior,part-time,junior",50479.90,3.8,Last review cycle: Q4,2023-09-20
+108,Farhan,Johnson,"Wayne, Stark, and Partners",farhan.johnson108@example.com,Support,Runs the internal book club.,"lead,remote,certified,part-time",91156.71,3.2,Last review cycle: Q4,2019-05-24
+109,Tessa,Yamada,Umbrella Corp,tessa.yamada109@example.com,Marketing,Enjoys hiking and woodworking on weekends.,"lead,on-site",180477.51,3.8,Last review cycle: Q4,2017-10-23
+110,Carlos,Kim,Stark Industries,carlos.kim110@example.com,Legal,Fluent in four languages.,"part-time,senior",-3584.10,2.7,Last review cycle: Q3,2015-06-10
+111,Farhan,Muller,Soylent,farhan.muller111@example.com,Support,Previously worked at three different startups.,"junior,certified",1.62e-6,3.0,Last review cycle: Q1,2020-10-05
+112,Tessa,Silva,Initech,tessa.silva112@example.com,Marketing,Previously worked at three different startups.,"night-shift,remote",102520.21,3.7,Last review cycle: Q2,2022-10-10
+113,Omar,Muller,Umbrella Corp,omar.muller113@example.com,Finance,"His nickname is ""The Closer"" on the sales team.","lead,night-shift",109635.20,2.1,Last review cycle: Q4,2023-09-14
+114,Farhan,Yamada,Hooli,farhan.yamada114@example.com,Finance,Previously worked at three different startups.,"remote,night-shift,lead",122635.70,1.4,Last review cycle: Q1,2019-02-25
+115,Farhan,Kim,Hooli,farhan.kim115@example.com,Research,Previously worked at three different startups.,"senior,contractor,night-shift,junior",175266.07,2.7,,2021-09-12
+116,Hiro,Silva,Umbrella Corp,hiro.silva116@example.com,Sales,Previously worked at three different startups.,lead,175315.63,4.4,Last review cycle: Q3,2017-03-02
+117,Jamal,Yamada,"Acme, Inc.",jamal.yamada117@example.com,Research,Runs the internal book club.,"certified,remote,senior,part-time",80829.35,4.3,Last review cycle: Q4,2016-05-08
+118,Jamal,Nguyen,Initech,jamal.nguyen118@example.com,Engineering,Runs the internal book club.,"senior,certified,night-shift,on-site",120047.53,3.5,Last review cycle: Q2,2017-05-14
+119,Alice,Andersen,Initech,alice.andersen119@example.com,Support,,"junior,senior,lead,remote",178476.51,,Last review cycle: Q1,2021-08-02
+120,Maya,Johnson,Stark Industries,maya.johnson120@example.com,Operations,"Joined as an intern.
+Promoted after one year.
+Now leads the team.","senior,lead,contractor",147611.74,3.5,"Flagged for review, see ticket #120, priority ""high""",2024-12-25
+121,Kira,Garcia,Umbrella Corp,kira.garcia121@example.com,Engineering,,"junior,night-shift,part-time",-3526.94,4.2,Last review cycle: Q1,2022-01-10
+122,Grace,Smith,Globex,grace.smith122@example.com,Finance,Fluent in four languages.,"part-time,intern,night-shift",80463.93,4.0,Last review cycle: Q2,2019-06-28
+123,Bob,Yamada,Umbrella Corp,bob.yamada123@example.com,Support,Enjoys hiking and woodworking on weekends.,"intern,certified,night-shift",170249.25,2.5,Last review cycle: Q2,2022-12-16
+124,Liu,Diallo,Globex,liu.diallo124@example.com,Operations,Runs the internal book club.,intern,129343.46,4.3,Last review cycle: Q3,2020-02-03
+125,Kira,Wong,Umbrella Corp,kira.wong125@example.com,Operations,"His nickname is ""The Closer"" on the sales team.","junior,night-shift,lead,contractor",50929.72,4.5,Last review cycle: Q3,2024-07-09
+126,Bob,Nguyen,"Wayne, Stark, and Partners",bob.nguyen126@example.com,Legal,,"remote,junior",163813.70,3.7,Last review cycle: Q4,2015-03-03
+127,Hiro,Diallo,Umbrella Corp,hiro.diallo127@example.com,Support,Runs the internal book club.,certified,66481.34,2.8,Last review cycle: Q3,2020-08-25
+128,Carlos,Andersen,Hooli,carlos.andersen128@example.com,Marketing,Fluent in four languages.,"lead,on-site,contractor,remote",48627.87,1.7,Last review cycle: Q4,2023-02-09
+129,Ines,Ivanov,Initech,ines.ivanov129@example.com,Research,,"night-shift,contractor,senior",64001.98,1.3,Last review cycle: Q2,2022-02-26
+130,Kira,Wong,Stark Industries,kira.wong130@example.com,Support,Enjoys hiking and woodworking on weekends.,"on-site,junior,part-time",156117.49,3.0,Last review cycle: Q1,2018-03-08
+131,Priya,Smith,Hooli,priya.smith131@example.com,Support,,"night-shift,part-time,junior",130672.77,1.3,Last review cycle: Q3,2021-12-24
+132,Priya,Rossi,Soylent,priya.rossi132@example.com,Legal,,junior,-4889.52,3.6,Last review cycle: Q4,2022-11-17
+133,Liu,Garcia,Initech,liu.garcia133@example.com,Marketing,"His nickname is ""The Closer"" on the sales team.",senior,117534.30,2.2,Last review cycle: Q2,2020-12-08
+134,Liu,Rossi,Globex,liu.rossi134@example.com,Operations,Fluent in four languages.,"part-time,on-site",62523.84,2.2,Last review cycle: Q1,2023-11-06
+135,Sam,Andersen,"Acme, Inc.",sam.andersen135@example.com,Marketing,,"certified,remote,part-time",56371.20,4.8,"Flagged for review, see ticket #135, priority ""high""",2024-05-21
+136,Grace,Diallo,Hooli,grace.diallo136@example.com,Legal,Enjoys hiking and woodworking on weekends.,"part-time,on-site,certified,contractor",79282.91,,Last review cycle: Q4,2019-08-03
+137,Bob,Garcia,Soylent,bob.garcia137@example.com,Research,Runs the internal book club.,"contractor,lead,junior,night-shift",165607.91,2.3,Last review cycle: Q3,2021-03-25
+138,Liu,Rossi,Umbrella Corp,liu.rossi138@example.com,Sales,Previously worked at three different startups.,"senior,on-site,night-shift,certified",64722.87,1.2,,2021-10-14
+139,Hiro,Yamada,Umbrella Corp,hiro.yamada139@example.com,Marketing,,"contractor,junior,night-shift",184435.72,2.9,Last review cycle: Q3,2022-01-03
+140,Maya,Rossi,Initech,maya.rossi140@example.com,Research,"Joined as an intern.
+Promoted after one year.
+Now leads the team.","remote,certified,on-site",114285.19,4.5,Last review cycle: Q4,2019-09-01
+141,Dana,Silva,Umbrella Corp,dana.silva141@example.com,Marketing,Fluent in four languages.,"lead,remote,intern,part-time",124839.43,1.8,Last review cycle: Q3,2016-07-17
+142,Omar,Diallo,Hooli,omar.diallo142@example.com,Operations,,junior,181511.59,2.6,Last review cycle: Q3,2023-06-25
+143,Eve,Muller,Hooli,eve.muller143@example.com,Legal,Enjoys hiking and woodworking on weekends.,remote,-1548.15,2.3,Last review cycle: Q4,2023-08-05
+144,Tessa,Rossi,"Wayne, Stark, and Partners",tessa.rossi144@example.com,Marketing,,"junior,intern,on-site",128121.45,3.0,Last review cycle: Q4,2024-05-16
+145,Alice,Johnson,Stark Industries,alice.johnson145@example.com,Support,"She said ""just ship it"" during standup.","certified,on-site,remote,part-time",111442.63,4.9,Last review cycle: Q2,2015-10-16
+146,Farhan,Rossi,Initech,farhan.rossi146@example.com,Legal,Previously worked at three different startups.,certified,177748.72,1.4,Last review cycle: Q1,2022-06-14
+147,Eve,Silva,Soylent,eve.silva147@example.com,Finance,,"remote,junior,contractor,on-site",90506.93,3.6,Last review cycle: Q4,2020-03-15
+148,Rosa,Johnson,Stark Industries,rosa.johnson148@example.com,Support,Fluent in four languages.,"contractor,certified,on-site,night-shift",3.39e-5,4.1,Last review cycle: Q2,2022-06-16
+149,Liu,Rossi,Umbrella Corp,liu.rossi149@example.com,Operations,Enjoys hiking and woodworking on weekends.,"intern,lead,junior,night-shift",50889.31,4.8,Last review cycle: Q1,2020-08-21
+150,Ines,Ivanov,Initech,ines.ivanov150@example.com,Research,Previously worked at three different startups.,"part-time,on-site,junior",60291.72,4.0,"Flagged for review, see ticket #150, priority ""high""",2018-04-02
+151,Quinn,Muller,Globex,quinn.muller151@example.com,Finance,Enjoys hiking and woodworking on weekends.,"lead,night-shift,senior,certified",152907.25,1.0,Last review cycle: Q2,2021-11-16
+152,Priya,Wong,Umbrella Corp,priya.wong152@example.com,Finance,Fluent in four languages.,"remote,senior,contractor",119921.32,3.9,Last review cycle: Q1,2017-07-27
+153,Farhan,Smith,"Rivera, Diaz, LLC",farhan.smith153@example.com,Legal,"She said ""just ship it"" during standup.","remote,certified,on-site",124514.66,,Last review cycle: Q1,2020-05-15
+154,Rosa,Rossi,Initech,rosa.rossi154@example.com,Research,,"on-site,contractor,senior,junior",-1649.98,2.8,Last review cycle: Q3,2017-01-24
+155,Kira,Diallo,Hooli,kira.diallo155@example.com,Operations,Previously worked at three different startups.,"certified,intern",160778.58,3.1,Last review cycle: Q1,2021-11-04
+156,Farhan,Garcia,Umbrella Corp,farhan.garcia156@example.com,Research,Previously worked at three different startups.,on-site,98700.41,2.8,Last review cycle: Q3,2020-05-19
+157,Sam,Smith,Stark Industries,sam.smith157@example.com,Operations,Fluent in four languages.,"remote,senior",110155.30,1.6,Last review cycle: Q3,2016-11-10
+158,Liu,Andersen,Initech,liu.andersen158@example.com,Finance,Previously worked at three different startups.,"junior,night-shift,lead,contractor",143271.70,4.7,Last review cycle: Q2,2018-11-25
+159,Tessa,Yamada,Hooli,tessa.yamada159@example.com,Sales,Runs the internal book club.,"senior,certified,remote",161028.37,4.6,Last review cycle: Q2,2024-09-05
+160,Farhan,Johnson,Globex,farhan.johnson160@example.com,Research,"Started in support.
+Moved to engineering in 2021.
+Mentors new hires.","certified,night-shift",57731.83,3.0,Last review cycle: Q1,2022-03-17
+161,Noah,Patel,Hooli,noah.patel161@example.com,Engineering,Runs the internal book club.,"remote,intern,on-site",159303.45,4.0,,2024-02-02
+162,Noah,Johnson,"Smith, Jones & Co.",noah.johnson162@example.com,Sales,Enjoys hiking and woodworking on weekends.,"remote,on-site,intern,senior",152656.09,4.1,Last review cycle: Q4,2020-07-15
+163,Maya,Silva,Stark Industries,maya.silva163@example.com,Sales,,"lead,senior",69986.31,3.1,Last review cycle: Q2,2018-01-25
+164,Alice,Kim,Stark Industries,alice.kim164@example.com,Research,,"part-time,intern,contractor,senior",109487.54,1.6,Last review cycle: Q2,2016-01-26
+165,Noah,Andersen,Initech,noah.andersen165@example.com,Engineering,"She said ""just ship it"" during standup.",senior,-3375.78,2.8,"Flagged for review, see ticket #165, priority ""high""",2015-04-24
+166,Bob,Silva,Initech,bob.silva166@example.com,Research,,"remote,junior",115545.42,2.2,Last review cycle: Q3,2024-10-25
+167,Kira,Muller,Initech,kira.muller167@example.com,Operations,,"intern,on-site",83521.55,3.2,Last review cycle: Q2,2021-09-16
+168,Bob,Johnson,Hooli,bob.johnson168@example.com,Legal,Fluent in four languages.,"intern,junior,on-site,contractor",70743.06,3.2,Last review cycle: Q2,2018-05-28
+169,Eve,Diallo,Globex,eve.diallo169@example.com,Research,,"intern,part-time,junior,contractor",79000.19,1.8,Last review cycle: Q1,2022-06-03
+170,Rosa,Ivanov,Globex,rosa.ivanov170@example.com,Finance,Fluent in four languages.,"certified,remote,senior,night-shift",157651.09,,Last review cycle: Q2,2022-04-28
+171,Kira,Kim,"Acme, Inc.",kira.kim171@example.com,Engineering,Previously worked at three different startups.,night-shift,173021.78,3.8,Last review cycle: Q2,2021-04-18
+172,Kira,Diallo,Soylent,kira.diallo172@example.com,Operations,Runs the internal book club.,"on-site,certified,lead",116794.32,3.0,Last review cycle: Q1,2022-06-07
+173,Liu,Johnson,Globex,liu.johnson173@example.com,Legal,"The report was marked ""final"" three times.","junior,remote",81508.38,4.7,Last review cycle: Q4,2019-03-07
+174,Kira,Muller,Hooli,kira.muller174@example.com,Legal,Previously worked at three different startups.,"part-time,lead,on-site,intern",160022.87,4.9,Last review cycle: Q4,2022-03-24
+175,Liu,Garcia,Stark Industries,liu.garcia175@example.com,Marketing,,"junior,part-time,remote,on-site",49735.33,4.4,Last review cycle: Q1,2015-07-05
+176,Hiro,Nguyen,Globex,hiro.nguyen176@example.com,Marketing,Previously worked at three different startups.,"lead,remote,night-shift,certified",-2951.42,1.0,Last review cycle: Q4,2015-01-17
+177,Ines,Rossi,Globex,ines.rossi177@example.com,Operations,,"junior,senior,part-time,on-site",65845.65,1.8,Last review cycle: Q3,2020-05-26
+178,Maya,Nguyen,Soylent,maya.nguyen178@example.com,Support,Runs the internal book club.,"contractor,on-site",140765.83,4.4,Last review cycle: Q1,2016-07-13
+179,Maya,Rossi,Globex,maya.rossi179@example.com,Research,Enjoys hiking and woodworking on weekends.,"senior,night-shift",163346.17,3.6,Last review cycle: Q3,2024-02-17
+180,Bob,Muller,"Rivera, Diaz, LLC",bob.muller180@example.com,Finance,"Relocated from the Austin office.
+Specializes in distributed systems.",senior,140820.02,2.1,"Flagged for review, see ticket #180, priority ""high""",2023-10-22
+181,Bob,Garcia,Globex,bob.garcia181@example.com,Support,Previously worked at three different startups.,"intern,senior",86898.76,3.3,Last review cycle: Q4,2023-06-13
+182,Eve,Diallo,Hooli,eve.diallo182@example.com,Sales,Fluent in four languages.,senior,106192.36,4.4,Last review cycle: Q3,2024-10-20
+183,Maya,Diallo,Globex,maya.diallo183@example.com,Support,Fluent in four languages.,"night-shift,contractor,lead,on-site",176760.00,2.7,Last review cycle: Q4,2016-10-10
+184,Hiro,Ivanov,Globex,hiro.ivanov184@example.com,Sales,Fluent in four languages.,"intern,junior",148551.74,2.3,,2016-02-01
+185,Jamal,Patel,Umbrella Corp,jamal.patel185@example.com,Support,"She said ""just ship it"" during standup.","senior,junior",4.45e-4,3.2,Last review cycle: Q4,2016-01-03
+186,Liu,Rossi,Hooli,liu.rossi186@example.com,Sales,,"intern,remote,on-site",102933.41,4.1,Last review cycle: Q2,2024-09-06
+187,Maya,Garcia,Umbrella Corp,maya.garcia187@example.com,Marketing,Fluent in four languages.,"night-shift,junior,senior",-1668.83,,Last review cycle: Q3,2021-05-16
+188,Carlos,Johnson,Initech,carlos.johnson188@example.com,Operations,Runs the internal book club.,"night-shift,senior",63968.53,1.0,Last review cycle: Q4,2020-10-13
+189,Kira,Patel,"Rivera, Diaz, LLC",kira.patel189@example.com,Support,,"on-site,lead",129449.58,3.8,Last review cycle: Q4,2020-03-13
+190,Kira,Kim,Hooli,kira.kim190@example.com,Research,Previously worked at three different startups.,"intern,on-site,certified",96102.18,4.7,Last review cycle: Q2,2024-09-06
+191,Rosa,Smith,Stark Industries,rosa.smith191@example.com,Research,Previously worked at three different startups.,"on-site,senior,intern,lead",114902.45,3.5,Last review cycle: Q2,2019-11-05
+192,Noah,Diallo,Globex,noah.diallo192@example.com,Legal,Runs the internal book club.,"certified,intern,part-time,on-site",50147.12,4.9,Last review cycle: Q1,2016-04-22
+193,Liu,Garcia,Hooli,liu.garcia193@example.com,Engineering,"The report was marked ""final"" three times.","lead,intern,senior,remote",58804.92,1.9,Last review cycle: Q2,2022-06-13
+194,Omar,Diallo,Umbrella Corp,omar.diallo194@example.com,Marketing,Enjoys hiking and woodworking on weekends.,"senior,on-site,intern,remote",61249.71,4.8,Last review cycle: Q2,2020-05-11
+195,Omar,Diallo,Hooli,omar.diallo195@example.com,Finance,Runs the internal book club.,"night-shift,senior,certified",146079.15,2.8,"Flagged for review, see ticket #195, priority ""high""",2016-05-02
+196,Dana,Smith,Stark Industries,dana.smith196@example.com,Support,Enjoys hiking and woodworking on weekends.,"contractor,part-time",69423.45,1.6,Last review cycle: Q4,2022-04-26
+197,Maya,Wong,Initech,maya.wong197@example.com,Marketing,Runs the internal book club.,"remote,contractor,night-shift,on-site",105137.40,1.0,Last review cycle: Q2,2018-05-25
+198,Carlos,Andersen,"Acme, Inc.",carlos.andersen198@example.com,Sales,Fluent in four languages.,"contractor,night-shift,senior",-2049.41,4.5,Last review cycle: Q3,2024-07-20
+199,Maya,Andersen,Umbrella Corp,maya.andersen199@example.com,Sales,Fluent in four languages.,"certified,junior,on-site,night-shift",127623.57,3.7,Last review cycle: Q3,2016-04-10
+200,Dana,Garcia,Stark Industries,dana.garcia200@example.com,Support,"Joined as an intern.
+Promoted after one year.
+Now leads the team.","intern,junior,certified,contractor",71005.52,3.5,Last review cycle: Q2,2023-03-16
+201,Jamal,Garcia,Umbrella Corp,jamal.garcia201@example.com,Marketing,Runs the internal book club.,lead,178257.87,2.9,Last review cycle: Q2,2021-09-17
+202,Priya,Silva,Soylent,priya.silva202@example.com,Research,Runs the internal book club.,"junior,senior,remote,intern",151547.93,2.2,Last review cycle: Q3,2018-09-10
+203,Farhan,Diallo,Hooli,farhan.diallo203@example.com,Research,Runs the internal book club.,certified,60988.93,4.1,Last review cycle: Q3,2023-01-25
+204,Omar,Rossi,Soylent,omar.rossi204@example.com,Finance,Enjoys hiking and woodworking on weekends.,"on-site,remote",107962.53,,Last review cycle: Q3,2016-08-28
+205,Dana,Diallo,Initech,dana.diallo205@example.com,Finance,"The report was marked ""final"" three times.","certified,intern,junior",131261.17,4.1,Last review cycle: Q2,2015-10-12
+206,Rosa,Kim,Umbrella Corp,rosa.kim206@example.com,Marketing,Fluent in four languages.,"certified,on-site,senior",63982.45,4.0,Last review cycle: Q4,2015-05-28
+207,Eve,Ivanov,"Acme, Inc.",eve.ivanov207@example.com,Marketing,Previously worked at three different startups.,"contractor,intern,night-shift",64904.03,3.5,,2021-07-15
+208,Carlos,Wong,Soylent,carlos.wong208@example.com,Sales,,"lead,night-shift,part-time",90820.50,1.0,Last review cycle: Q1,2022-11-22
+209,Liu,Yamada,Hooli,liu.yamada209@example.com,Sales,Runs the internal book club.,"intern,contractor",-2978.86,2.3,Last review cycle: Q3,2020-09-19
+210,Eve,Andersen,Umbrella Corp,eve.andersen210@example.com,Research,Enjoys hiking and woodworking on weekends.,senior,132665.13,4.3,"Flagged for review, see ticket #210, priority ""high""",2015-02-28
+211,Farhan,Patel,Globex,farhan.patel211@example.com,Research,Runs the internal book club.,"junior,on-site",67256.84,4.7,Last review cycle: Q3,2016-11-12
+212,Ines,Nguyen,Stark Industries,ines.nguyen212@example.com,Support,Previously worked at three different startups.,intern,132584.60,3.9,Last review cycle: Q2,2021-11-03
+213,Dana,Smith,Soylent,dana.smith213@example.com,Finance,"She said ""just ship it"" during standup.","certified,contractor",117722.20,2.8,Last review cycle: Q1,2020-02-28
+214,Noah,Ivanov,Soylent,noah.ivanov214@example.com,Marketing,Enjoys hiking and woodworking on weekends.,"intern,senior",147306.87,1.4,Last review cycle: Q3,2020-05-05
+215,Maya,Diallo,Stark Industries,maya.diallo215@example.com,Marketing,Previously worked at three different startups.,part-time,123860.77,3.4,Last review cycle: Q2,2022-06-24
+216,Grace,Wong,"Rivera, Diaz, LLC",grace.wong216@example.com,Marketing,,"contractor,senior,part-time,night-shift",150342.39,3.4,Last review cycle: Q4,2020-07-11
+217,Eve,Muller,Stark Industries,eve.muller217@example.com,Operations,Enjoys hiking and woodworking on weekends.,"part-time,on-site",154055.75,3.8,Last review cycle: Q3,2018-09-20
+218,Quinn,Muller,Umbrella Corp,quinn.muller218@example.com,Legal,Enjoys hiking and woodworking on weekends.,"night-shift,intern",60784.11,3.0,Last review cycle: Q1,2023-01-12
+219,Kira,Garcia,Hooli,kira.garcia219@example.com,Legal,Runs the internal book club.,"part-time,junior,night-shift",178623.42,4.1,Last review cycle: Q1,2024-02-01
+220,Ines,Muller,Globex,ines.muller220@example.com,Engineering,"Relocated from the Austin office.
+Specializes in distributed systems.","part-time,intern,certified",-3807.24,1.3,Last review cycle: Q2,2019-02-10
+221,Carlos,Rossi,Initech,carlos.rossi221@example.com,Finance,,"intern,senior,on-site",142814.62,,Last review cycle: Q2,2015-04-03
+222,Noah,Nguyen,Hooli,noah.nguyen222@example.com,Research,,on-site,6.33e-4,4.0,Last review cycle: Q1,2015-12-05
+223,Alice,Garcia,Umbrella Corp,alice.garcia223@example.com,Research,,"junior,lead,certified",149968.69,4.5,Last review cycle: Q1,2015-06-26
+224,Noah,Kim,Umbrella Corp,noah.kim224@example.com,Sales,,night-shift,108727.69,2.4,Last review cycle: Q4,2024-03-12
+225,Farhan,Kim,"Smith, Jones & Co.",farhan.kim225@example.com,Sales,"She said ""just ship it"" during standup.",remote,165216.46,1.0,"Flagged for review, see ticket #225, priority ""high""",2015-08-12
+226,Maya,Garcia,Globex,maya.garcia226@example.com,Marketing,,"contractor,lead,certified,night-shift",173219.67,2.3,Last review cycle: Q1,2024-06-04
+227,Quinn,Wong,Initech,quinn.wong227@example.com,Engineering,Previously worked at three different startups.,intern,54649.70,2.9,Last review cycle: Q3,2019-06-03
+228,Rosa,Patel,Umbrella Corp,rosa.patel228@example.com,Engineering,Previously worked at three different startups.,"certified,on-site,contractor",109949.74,3.4,Last review cycle: Q4,2018-12-18
+229,Hiro,Garcia,Soylent,hiro.garcia229@example.com,Engineering,Enjoys hiking and woodworking on weekends.,"part-time,lead",134031.86,3.8,Last review cycle: Q1,2020-01-25
+230,Maya,Yamada,Globex,maya.yamada230@example.com,Operations,Previously worked at three different startups.,"intern,night-shift",179565.91,4.9,,2017-12-09
+231,Carlos,Smith,Hooli,carlos.smith231@example.com,Finance,Runs the internal book club.,"night-shift,senior,part-time",-3021.71,3.5,Last review cycle: Q4,2016-10-19
+232,Bob,Silva,Initech,bob.silva232@example.com,Marketing,Fluent in four languages.,"lead,intern,certified",89528.08,2.1,Last review cycle: Q1,2018-03-25
+233,Sam,Nguyen,Globex,sam.nguyen233@example.com,Marketing,"She said ""just ship it"" during standup.","night-shift,lead,intern,remote",120029.44,4.9,Last review cycle: Q2,2022-05-15
+234,Ines,Yamada,"Smith, Jones & Co.",ines.yamada234@example.com,Sales,Previously worked at three different startups.,"certified,remote,contractor",162029.47,2.3,Last review cycle: Q1,2018-06-13
+235,Quinn,Smith,Umbrella Corp,quinn.smith235@example.com,Operations,Previously worked at three different startups.,intern,164644.18,3.2,Last review cycle: Q2,2016-08-04
+236,Eve,Nguyen,Globex,eve.nguyen236@example.com,Engineering,Previously worked at three different startups.,"contractor,intern",97113.56,3.5,Last review cycle: Q1,2024-10-09
+237,Carlos,Smith,Initech,carlos.smith237@example.com,Sales,Runs the internal book club.,"senior,lead",62153.87,4.8,Last review cycle: Q1,2017-10-14
+238,Maya,Patel,Soylent,maya.patel238@example.com,Engineering,Runs the internal book club.,"lead,contractor",172162.59,,Last review cycle: Q3,2019-08-05
+239,Bob,Andersen,Stark Industries,bob.andersen239@example.com,Finance,Fluent in four languages.,"intern,part-time,night-shift,remote",57281.02,2.5,Last review cycle: Q4,2018-11-26
+240,Quinn,Muller,Soylent,quinn.muller240@example.com,Engineering,"Started in support.
+Moved to engineering in 2021.
+Mentors new hires.","night-shift,part-time,certified",93164.78,3.3,"Flagged for review, see ticket #240, priority ""high""",2020-07-09
+241,Farhan,Smith,Hooli,farhan.smith241@example.com,Support,Previously worked at three different startups.,on-site,53202.77,5.0,Last review cycle: Q3,2024-04-06
+242,Dana,Muller,Umbrella Corp,dana.muller242@example.com,Finance,,contractor,-3302.77,4.9,Last review cycle: Q4,2020-03-06
+243,Hiro,Andersen,"Wayne, Stark, and Partners",hiro.andersen243@example.com,Support,,lead,177658.22,3.3,Last review cycle: Q2,2022-09-10
+244,Farhan,Patel,Globex,farhan.patel244@example.com,Engineering,Enjoys hiking and woodworking on weekends.,"certified,contractor",47789.92,2.9,Last review cycle: Q3,2024-04-26
+245,Eve,Johnson,Umbrella Corp,eve.johnson245@example.com,Marketing,"She said ""just ship it"" during standup.",junior,127125.28,4.7,Last review cycle: Q1,2023-06-03
+246,Liu,Ivanov,Hooli,liu.ivanov246@example.com,Legal,Enjoys hiking and woodworking on weekends.,"on-site,lead,junior",181620.49,3.9,Last review cycle: Q4,2022-11-11
+247,Farhan,Ivanov,Initech,farhan.ivanov247@example.com,Support,,"intern,on-site",147759.30,2.2,Last review cycle: Q2,2015-12-19
+248,Maya,Yamada,Initech,maya.yamada248@example.com,Engineering,,"certified,contractor,senior",176136.29,1.6,Last review cycle: Q1,2018-06-11
+249,Farhan,Wong,Stark Industries,farhan.wong249@example.com,Sales,Fluent in four languages.,"remote,on-site,contractor,senior",142044.65,2.4,Last review cycle: Q1,2015-01-13
+250,Omar,Ivanov,Initech,omar.ivanov250@example.com,Legal,Runs the internal book club.,"intern,lead,certified,remote",161032.98,4.2,Last review cycle: Q2,2017-08-03
+251,Bob,Kim,Umbrella Corp,bob.kim251@example.com,Engineering,Fluent in four languages.,senior,92853.15,4.6,Last review cycle: Q2,2016-09-03
+252,Kira,Andersen,"Smith, Jones & Co.",kira.andersen252@example.com,Research,Runs the internal book club.,"certified,intern",66994.53,1.4,Last review cycle: Q2,2018-07-23
+253,Rosa,Ivanov,Stark Industries,rosa.ivanov253@example.com,Operations,"His nickname is ""The Closer"" on the sales team.","contractor,senior,remote",-2571.61,3.2,,2022-03-02
+254,Liu,Smith,Globex,liu.smith254@example.com,Legal,Fluent in four languages.,"contractor,senior,remote,part-time",68916.51,2.2,Last review cycle: Q1,2022-02-10
+255,Maya,Patel,Stark Industries,maya.patel255@example.com,Research,Fluent in four languages.,part-time,99253.80,,"Flagged for review, see ticket #255, priority ""high""",2020-07-12
+256,Farhan,Patel,Umbrella Corp,farhan.patel256@example.com,Engineering,Runs the internal book club.,"on-site,contractor,certified,night-shift",53629.51,4.0,Last review cycle: Q1,2016-11-12
+257,Rosa,Silva,Hooli,rosa.silva257@example.com,Finance,Enjoys hiking and woodworking on weekends.,"part-time,intern,night-shift,on-site",168431.54,2.9,Last review cycle: Q1,2021-12-02
+258,Quinn,Andersen,Globex,quinn.andersen258@example.com,Marketing,Runs the internal book club.,"junior,contractor",158184.50,1.5,Last review cycle: Q4,2016-11-14
+259,Grace,Yamada,Hooli,grace.yamada259@example.com,Marketing,Fluent in four languages.,"senior,certified,intern",5.45e-4,2.3,Last review cycle: Q3,2023-08-28
+260,Alice,Diallo,Globex,alice.diallo260@example.com,Legal,"Relocated from the Austin office.
+Specializes in distributed systems.","junior,senior",174489.94,3.3,Last review cycle: Q1,2019-09-12
+261,Noah,Kim,"Rivera, Diaz, LLC",noah.kim261@example.com,Legal,,"remote,junior,on-site,contractor",65139.37,3.4,Last review cycle: Q4,2015-07-11
+262,Hiro,Smith,Umbrella Corp,hiro.smith262@example.com,Research,Fluent in four languages.,lead,159434.03,2.2,Last review cycle: Q3,2022-12-22
+263,Dana,Yamada,Initech,dana.yamada263@example.com,Finance,Fluent in four languages.,"lead,on-site,intern,part-time",135377.67,1.8,Last review cycle: Q2,2021-12-16
+264,Quinn,Yamada,Globex,quinn.yamada264@example.com,Support,,"senior,on-site",-3838.28,2.6,Last review cycle: Q1,2017-04-27
+265,Grace,Yamada,Initech,grace.yamada265@example.com,Engineering,"She said ""just ship it"" during standup.","remote,lead,contractor,junior",96569.27,2.9,Last review cycle: Q4,2016-11-01
+266,Hiro,Johnson,Hooli,hiro.johnson266@example.com,Research,Runs the internal book club.,"night-shift,part-time",93966.39,1.7,Last review cycle: Q3,2016-05-01
+267,Maya,Smith,Hooli,maya.smith267@example.com,Marketing,Previously worked at three different startups.,"contractor,certified",82671.70,2.6,Last review cycle: Q1,2015-08-05
+268,Farhan,Andersen,Initech,farhan.andersen268@example.com,Engineering,Fluent in four languages.,"on-site,intern,part-time",164222.06,2.8,Last review cycle: Q2,2022-05-22
+269,Quinn,Yamada,Hooli,quinn.yamada269@example.com,Legal,Enjoys hiking and woodworking on weekends.,part-time,184920.11,4.9,Last review cycle: Q3,2023-11-20
+270,Tessa,Kim,"Smith, Jones & Co.",tessa.kim270@example.com,Operations,Runs the internal book club.,lead,183370.54,3.6,"Flagged for review, see ticket #270, priority ""high""",2019-05-21
+271,Jamal,Muller,Hooli,jamal.muller271@example.com,Marketing,Previously worked at three different startups.,certified,101573.78,2.3,Last review cycle: Q2,2015-11-16
+272,Jamal,Kim,Soylent,jamal.kim272@example.com,Legal,Runs the internal book club.,certified,144129.65,,Last review cycle: Q2,2020-12-23
+273,Hiro,Wong,Stark Industries,hiro.wong273@example.com,Research,"His nickname is ""The Closer"" on the sales team.","junior,part-time,certified",86129.77,2.9,Last review cycle: Q3,2023-03-22
+274,Kira,Wong,Initech,kira.wong274@example.com,Sales,Fluent in four languages.,"on-site,intern",155332.66,2.3,Last review cycle: Q3,2024-05-15
+275,Dana,Patel,Stark Industries,dana.patel275@example.com,Engineering,,night-shift,-4557.70,3.0,Last review cycle: Q4,2023-05-14
+276,Bob,Yamada,Initech,bob.yamada276@example.com,Marketing,Previously worked at three different startups.,"intern,night-shift,junior",89293.68,3.9,,2016-08-11
+277,Farhan,Johnson,Globex,farhan.johnson277@example.com,Engineering,Runs the internal book club.,"contractor,junior,part-time",113540.79,4.1,Last review cycle: Q1,2017-10-14
+278,Noah,Silva,Soylent,noah.silva278@example.com,Legal,Runs the internal book club.,remote,119729.56,3.9,Last review cycle: Q1,2020-09-07
+279,Alice,Wong,"Acme, Inc.",alice.wong279@example.com,Engineering,Previously worked at three different startups.,"on-site,junior,senior",98697.07,3.4,Last review cycle: Q2,2016-01-10
+280,Jamal,Patel,Soylent,jamal.patel280@example.com,Support,"Started in support.
+Moved to engineering in 2021.
+Mentors new hires.","lead,night-shift",95295.12,1.8,Last review cycle: Q4,2015-04-08
+281,Eve,Muller,Hooli,eve.muller281@example.com,Engineering,,"senior,lead",144555.41,4.2,Last review cycle: Q4,2019-09-20
+282,Bob,Andersen,Stark Industries,bob.andersen282@example.com,Engineering,Enjoys hiking and woodworking on weekends.,remote,141564.96,2.7,Last review cycle: Q4,2016-09-09
+283,Priya,Ivanov,Initech,priya.ivanov283@example.com,Marketing,Enjoys hiking and woodworking on weekends.,"intern,senior,on-site",132191.69,3.8,Last review cycle: Q4,2016-09-24
+284,Tessa,Nguyen,Globex,tessa.nguyen284@example.com,Operations,Enjoys hiking and woodworking on weekends.,"contractor,certified,on-site,intern",118240.46,1.8,Last review cycle: Q4,2019-03-02
+285,Rosa,Patel,Stark Industries,rosa.patel285@example.com,Finance,"His nickname is ""The Closer"" on the sales team.","contractor,remote,part-time",139028.64,4.6,"Flagged for review, see ticket #285, priority ""high""",2024-11-16
+286,Eve,Nguyen,Stark Industries,eve.nguyen286@example.com,Sales,Enjoys hiking and woodworking on weekends.,"contractor,night-shift,on-site",-2056.50,1.2,Last review cycle: Q2,2015-05-12
+287,Kira,Silva,Globex,kira.silva287@example.com,Sales,Enjoys hiking and woodworking on weekends.,junior,137869.70,1.7,Last review cycle: Q3,2022-10-09
+288,Carlos,Johnson,"Acme, Inc.",carlos.johnson288@example.com,Support,Enjoys hiking and woodworking on weekends.,"intern,night-shift,on-site,certified",99000.17,4.4,Last review cycle: Q4,2017-02-05
+289,Bob,Yamada,Globex,bob.yamada289@example.com,Marketing,Runs the internal book club.,"certified,night-shift,junior,on-site",98165.11,,Last review cycle: Q3,2024-01-28
+290,Eve,Patel,Globex,eve.patel290@example.com,Research,Runs the internal book club.,"remote,senior,on-site,lead",88993.31,3.8,Last review cycle: Q2,2020-09-17
+291,Tessa,Nguyen,Stark Industries,tessa.nguyen291@example.com,Legal,Previously worked at three different startups.,"lead,intern,junior,part-time",160701.29,4.6,Last review cycle: Q1,2015-11-06
+292,Quinn,Yamada,Soylent,quinn.yamada292@example.com,Research,Previously worked at three different startups.,night-shift,89888.73,2.3,Last review cycle: Q3,2015-09-08
+293,Rosa,Wong,Soylent,rosa.wong293@example.com,Legal,"She said ""just ship it"" during standup.",night-shift,107186.44,3.3,Last review cycle: Q1,2022-08-11
+294,Dana,Patel,Globex,dana.patel294@example.com,Engineering,Runs the internal book club.,"remote,part-time,certified,intern",57725.38,3.4,Last review cycle: Q3,2023-09-07
+295,Omar,Johnson,Globex,omar.johnson295@example.com,Support,Previously worked at three different startups.,"lead,part-time,night-shift,certified",137003.41,3.9,Last review cycle: Q1,2016-11-08
+296,Alice,Johnson,Stark Industries,alice.johnson296@example.com,Support,Fluent in four languages.,"senior,remote,junior",4.94e-4,4.0,Last review cycle: Q4,2016-05-20
+297,Grace,Muller,"Rivera, Diaz, LLC",grace.muller297@example.com,Sales,Previously worked at three different startups.,"contractor,lead,senior,intern",-2657.88,4.7,Last review cycle: Q1,2022-08-22
+298,Sam,Rossi,Soylent,sam.rossi298@example.com,Marketing,Enjoys hiking and woodworking on weekends.,part-time,175943.16,4.4,Last review cycle: Q4,2023-03-23
+299,Sam,Garcia,Globex,sam.garcia299@example.com,Marketing,Runs the internal book club.,"part-time,intern,certified",182130.11,4.7,,2018-05-13
+300,Kira,Kim,Initech,kira.kim300@example.com,Research,"Joined as an intern.
+Promoted after one year.
+Now leads the team.","certified,part-time,on-site,intern",143209.20,4.4,"Flagged for review, see ticket #300, priority ""high""",2023-11-07
+301,Grace,Muller,Stark Industries,grace.muller301@example.com,Operations,Fluent in four languages.,"junior,part-time",120948.81,3.5,Last review cycle: Q1,2020-09-16
+302,Sam,Andersen,Stark Industries,sam.andersen302@example.com,Legal,,"intern,remote,senior",48538.10,1.6,Last review cycle: Q1,2018-05-25
+303,Farhan,Kim,Initech,farhan.kim303@example.com,Operations,Enjoys hiking and woodworking on weekends.,"contractor,part-time,remote",95215.54,2.8,Last review cycle: Q2,2023-07-08
+304,Quinn,Diallo,Stark Industries,quinn.diallo304@example.com,Operations,Enjoys hiking and woodworking on weekends.,"intern,certified,lead,on-site",52532.31,4.0,Last review cycle: Q2,2024-08-27
+305,Hiro,Wong,Hooli,hiro.wong305@example.com,Support,"The report was marked ""final"" three times.","contractor,on-site",107834.09,4.9,Last review cycle: Q1,2017-03-24
+306,Quinn,Nguyen,"Smith, Jones & Co.",quinn.nguyen306@example.com,Legal,Runs the internal book club.,"part-time,on-site,junior",67530.04,,Last review cycle: Q3,2015-06-15
+307,Eve,Smith,Umbrella Corp,eve.smith307@example.com,Marketing,,certified,163039.60,2.2,Last review cycle: Q3,2016-12-11
+308,Quinn,Muller,Hooli,quinn.muller308@example.com,Marketing,Enjoys hiking and woodworking on weekends.,"intern,part-time",-3148.14,1.4,Last review cycle: Q2,2018-11-11
+309,Kira,Johnson,Initech,kira.johnson309@example.com,Operations,,"part-time,remote,senior,lead",93441.02,2.0,Last review cycle: Q2,2015-11-11
+310,Maya,Diallo,Soylent,maya.diallo310@example.com,Sales,Fluent in four languages.,"remote,part-time,lead",117003.27,3.0,Last review cycle: Q4,2015-05-21
+311,Grace,Johnson,Globex,grace.johnson311@example.com,Sales,Previously worked at three different startups.,senior,74509.41,3.5,Last review cycle: Q2,2021-02-07
+312,Rosa,Yamada,Stark Industries,rosa.yamada312@example.com,Legal,Enjoys hiking and woodworking on weekends.,"remote,night-shift",145361.56,1.2,Last review cycle: Q1,2015-03-26
+313,Ines,Rossi,Hooli,ines.rossi313@example.com,Sales,"She said ""just ship it"" during standup.","intern,certified,night-shift",133230.42,2.7,Last review cycle: Q1,2021-11-04
+314,Rosa,Smith,Stark Industries,rosa.smith314@example.com,Sales,,senior,95078.02,3.0,Last review cycle: Q3,2019-10-03
+315,Jamal,Diallo,"Rivera, Diaz, LLC",jamal.diallo315@example.com,Research,Runs the internal book club.,night-shift,66885.29,1.9,"Flagged for review, see ticket #315, priority ""high""",2021-09-10
+316,Eve,Kim,Globex,eve.kim316@example.com,Support,,"senior,remote",45704.18,3.4,Last review cycle: Q1,2019-04-24
+317,Liu,Muller,Stark Industries,liu.muller317@example.com,Legal,,"junior,certified",75910.32,4.3,Last review cycle: Q2,2016-03-22
+318,Sam,Yamada,Hooli,sam.yamada318@example.com,Engineering,Runs the internal book club.,on-site,139035.93,2.0,Last review cycle: Q2,2024-08-11
+319,Liu,Garcia,Globex,liu.garcia319@example.com,Finance,Fluent in four languages.,contractor,-2271.14,2.8,Last review cycle: Q3,2024-03-19
+320,Sam,Johnson,Soylent,sam.johnson320@example.com,Support,"Joined as an intern.
+Promoted after one year.
+Now leads the team.",lead,79464.52,1.9,Last review cycle: Q4,2019-06-05
+321,Kira,Patel,Soylent,kira.patel321@example.com,Research,Fluent in four languages.,"night-shift,part-time,senior",69607.82,3.4,Last review cycle: Q3,2017-09-07
+322,Ines,Ivanov,Stark Industries,ines.ivanov322@example.com,Sales,Enjoys hiking and woodworking on weekends.,part-time,133427.71,4.3,,2024-07-25
+323,Sam,Muller,Hooli,sam.muller323@example.com,Engineering,Fluent in four languages.,"junior,lead,intern,senior",169801.26,,Last review cycle: Q3,2017-08-17
+324,Quinn,Nguyen,"Wayne, Stark, and Partners",quinn.nguyen324@example.com,Legal,,contractor,163717.46,4.2,Last review cycle: Q2,2023-03-15
+325,Farhan,Garcia,Stark Industries,farhan.garcia325@example.com,Marketing,"The report was marked ""final"" three times.","lead,remote,contractor,intern",113269.90,1.3,Last review cycle: Q3,2018-01-22
+326,Grace,Rossi,Soylent,grace.rossi326@example.com,Support,Runs the internal book club.,"remote,certified,lead,part-time",143523.08,3.1,Last review cycle: Q3,2019-10-18
+327,Sam,Garcia,Stark Industries,sam.garcia327@example.com,Legal,Runs the internal book club.,"certified,senior,on-site",97686.03,4.6,Last review cycle: Q4,2020-06-16
+328,Priya,Andersen,Hooli,priya.andersen328@example.com,Engineering,Previously worked at three different startups.,"junior,contractor,senior,on-site",135086.78,1.8,Last review cycle: Q2,2017-06-20
+329,Dana,Wong,Soylent,dana.wong329@example.com,Finance,Fluent in four languages.,night-shift,139532.12,2.9,Last review cycle: Q2,2021-01-08
+330,Bob,Garcia,Initech,bob.garcia330@example.com,Marketing,,certified,-1587.46,1.7,"Flagged for review, see ticket #330, priority ""high""",2017-09-13
+331,Tessa,Andersen,Stark Industries,tessa.andersen331@example.com,Engineering,Fluent in four languages.,contractor,107888.47,5.0,Last review cycle: Q4,2017-04-27
+332,Noah,Andersen,Hooli,noah.andersen332@example.com,Marketing,Previously worked at three different startups.,"junior,lead,night-shift",128514.67,1.3,Last review cycle: Q4,2021-03-04
+333,Alice,Muller,"Acme, Inc.",alice.muller333@example.com,Legal,"The report was marked ""final"" three times.",junior,4.81e-4,3.4,Last review cycle: Q1,2016-08-22
+334,Eve,Andersen,Stark Industries,eve.andersen334@example.com,Engineering,Runs the internal book club.,"lead,remote,intern,senior",176379.03,2.9,Last review cycle: Q4,2020-10-26
+335,Sam,Nguyen,Initech,sam.nguyen335@example.com,Legal,Fluent in four languages.,"contractor,senior,on-site,night-shift",167747.28,2.6,Last review cycle: Q2,2015-12-24
+336,Alice,Andersen,Hooli,alice.andersen336@example.com,Sales,Enjoys hiking and woodworking on weekends.,"contractor,lead,intern,junior",59921.65,2.7,Last review cycle: Q3,2019-09-14
+337,Sam,Johnson,Stark Industries,sam.johnson337@example.com,Operations,Runs the internal book club.,"intern,part-time",154730.38,2.9,Last review cycle: Q3,2023-09-16
+338,Ines,Kim,Stark Industries,ines.kim338@example.com,Support,Runs the internal book club.,"senior,contractor",107523.28,3.8,Last review cycle: Q2,2016-04-17
+339,Maya,Diallo,Hooli,maya.diallo339@example.com,Support,,junior,99474.52,3.5,Last review cycle: Q1,2017-08-20
+340,Noah,Nguyen,Umbrella Corp,noah.nguyen340@example.com,Sales,"Joined as an intern.
+Promoted after one year.
+Now leads the team.","senior,remote,intern",175295.90,,Last review cycle: Q4,2024-11-17
+341,Jamal,Ivanov,Initech,jamal.ivanov341@example.com,Engineering,Runs the internal book club.,"remote,contractor,on-site,senior",-1134.44,3.4,Last review cycle: Q2,2024-03-22
+342,Bob,Johnson,"Smith, Jones & Co.",bob.johnson342@example.com,Finance,Previously worked at three different startups.,on-site,154154.20,2.4,Last review cycle: Q4,2021-10-07
+343,Quinn,Smith,Globex,quinn.smith343@example.com,Sales,,"part-time,lead,certified",179860.27,2.1,Last review cycle: Q2,2022-07-19
+344,Alice,Kim,Soylent,alice.kim344@example.com,Marketing,,part-time,55134.04,2.2,Last review cycle: Q1,2023-05-18
+345,Sam,Kim,Soylent,sam.kim345@example.com,Research,"The report was marked ""final"" three times.","contractor,lead,night-shift,part-time",109500.86,3.3,,2015-08-04
+346,Ines,Nguyen,Stark Industries,ines.nguyen346@example.com,Legal,Previously worked at three different startups.,"lead,intern",178762.40,3.1,Last review cycle: Q1,2019-04-10
+347,Carlos,Silva,Globex,carlos.silva347@example.com,Support,,"night-shift,lead",94495.31,4.6,Last review cycle: Q3,2017-12-22
+348,Grace,Patel,Initech,grace.patel348@example.com,Finance,Previously worked at three different startups.,"contractor,certified,part-time",161891.67,4.3,Last review cycle: Q3,2017-02-04
+349,Carlos,Wong,Hooli,carlos.wong349@example.com,Research,Enjoys hiking and woodworking on weekends.,night-shift,96967.51,2.3,Last review cycle: Q3,2022-03-25
+350,Quinn,Kim,Initech,quinn.kim350@example.com,Legal,,"remote,part-time",156897.79,2.9,Last review cycle: Q1,2023-06-13
+351,Farhan,Patel,"Rivera, Diaz, LLC",farhan.patel351@example.com,Sales,Fluent in four languages.,remote,139374.43,2.5,Last review cycle: Q1,2020-06-20
+352,Ines,Garcia,Initech,ines.garcia352@example.com,Operations,Fluent in four languages.,"certified,lead,part-time,senior",-2995.08,1.8,Last review cycle: Q3,2020-07-09
+353,Omar,Garcia,Hooli,omar.garcia353@example.com,Marketing,"The report was marked ""final"" three times.","senior,on-site",157572.26,3.2,Last review cycle: Q4,2018-03-26
+354,Eve,Patel,Initech,eve.patel354@example.com,Engineering,Runs the internal book club.,"junior,part-time,lead,intern",113126.83,2.0,Last review cycle: Q1,2021-02-23
+355,Farhan,Smith,Umbrella Corp,farhan.smith355@example.com,Finance,Runs the internal book club.,night-shift,149243.05,2.0,Last review cycle: Q3,2023-09-26
+356,Ines,Johnson,Soylent,ines.johnson356@example.com,Engineering,Enjoys hiking and woodworking on weekends.,"certified,contractor,junior",182112.24,2.1,Last review cycle: Q3,2023-08-25
+357,Omar,Nguyen,Hooli,omar.nguyen357@example.com,Legal,Fluent in four languages.,"junior,certified,lead,contractor",133378.28,,Last review cycle: Q4,2016-02-06
+358,Kira,Muller,Umbrella Corp,kira.muller358@example.com,Support,Fluent in four languages.,"certified,intern,on-site",169276.85,4.1,Last review cycle: Q3,2024-09-15
+359,Noah,Garcia,Globex,noah.garcia359@example.com,Marketing,Previously worked at three different startups.,"on-site,senior",74480.01,2.6,Last review cycle: Q1,2016-08-18
+360,Bob,Smith,"Smith, Jones & Co.",bob.smith360@example.com,Legal,"Joined as an intern.
+Promoted after one year.
+Now leads the team.","certified,junior,senior",136676.57,4.5,"Flagged for review, see ticket #360, priority ""high""",2019-04-08
+361,Jamal,Patel,Initech,jamal.patel361@example.com,Marketing,,"remote,certified",137896.88,4.4,Last review cycle: Q3,2022-08-28
+362,Rosa,Kim,Initech,rosa.kim362@example.com,Research,,"certified,night-shift",133346.65,3.5,Last review cycle: Q4,2023-11-21
+363,Rosa,Kim,Soylent,rosa.kim363@example.com,Support,,"senior,night-shift",-2231.47,2.6,Last review cycle: Q2,2019-01-01
+364,Quinn,Yamada,Umbrella Corp,quinn.yamada364@example.com,Marketing,Fluent in four languages.,"part-time,remote,night-shift,intern",111789.39,1.0,Last review cycle: Q4,2019-10-08
+365,Alice,Rossi,Initech,alice.rossi365@example.com,Support,"His nickname is ""The Closer"" on the sales team.","intern,contractor,junior,lead",148196.50,2.6,Last review cycle: Q4,2018-05-03
+366,Noah,Wong,Hooli,noah.wong366@example.com,Finance,,"on-site,part-time,certified",102806.54,4.4,Last review cycle: Q2,2017-05-04
+367,Omar,Andersen,Umbrella Corp,omar.andersen367@example.com,Research,,"contractor,lead,remote,senior",51948.49,3.1,Last review cycle: Q2,2016-05-09
+368,Eve,Ivanov,Stark Industries,eve.ivanov368@example.com,Research,Enjoys hiking and woodworking on weekends.,"senior,junior",47061.48,1.9,,2021-05-26
+369,Priya,Johnson,"Smith, Jones & Co.",priya.johnson369@example.com,Research,Fluent in four languages.,junior,52845.37,4.1,Last review cycle: Q1,2023-08-06
+370,Grace,Yamada,Soylent,grace.yamada370@example.com,Operations,Enjoys hiking and woodworking on weekends.,contractor,4.08e-5,2.0,Last review cycle: Q1,2018-08-24
+371,Dana,Rossi,Soylent,dana.rossi371@example.com,Finance,Runs the internal book club.,"lead,junior,remote",149261.44,3.2,Last review cycle: Q1,2019-08-21
+372,Jamal,Muller,Globex,jamal.muller372@example.com,Support,Previously worked at three different startups.,contractor,133607.26,2.3,Last review cycle: Q2,2019-10-04
+373,Maya,Diallo,Globex,maya.diallo373@example.com,Finance,"She said ""just ship it"" during standup.","certified,junior,lead,intern",57527.19,1.6,Last review cycle: Q1,2024-06-25
+374,Bob,Smith,Stark Industries,bob.smith374@example.com,Support,Previously worked at three different startups.,junior,-2951.37,,Last review cycle: Q3,2023-11-25
+375,Liu,Diallo,Stark Industries,liu.diallo375@example.com,Research,Previously worked at three different startups.,intern,95143.45,1.5,"Flagged for review, see ticket #375, priority ""high""",2015-08-23
+376,Omar,Rossi,Hooli,omar.rossi376@example.com,Operations,Runs the internal book club.,"certified,junior",121106.88,2.3,Last review cycle: Q4,2019-10-28
+377,Rosa,Garcia,Hooli,rosa.garcia377@example.com,Sales,Previously worked at three different startups.,"on-site,certified,lead,contractor",45100.78,3.6,Last review cycle: Q4,2017-01-20
+378,Liu,Diallo,"Wayne, Stark, and Partners",liu.diallo378@example.com,Finance,Enjoys hiking and woodworking on weekends.,"contractor,part-time,night-shift,intern",122205.49,3.5,Last review cycle: Q3,2021-11-11
+379,Dana,Nguyen,Globex,dana.nguyen379@example.com,Sales,Previously worked at three different startups.,"remote,contractor",59987.72,1.8,Last review cycle: Q1,2024-11-27
+380,Maya,Wong,Hooli,maya.wong380@example.com,Research,"Started in support.
+Moved to engineering in 2021.
+Mentors new hires.","remote,lead,contractor",129833.51,1.3,Last review cycle: Q2,2022-02-15
+381,Bob,Johnson,Umbrella Corp,bob.johnson381@example.com,Legal,Enjoys hiking and woodworking on weekends.,"part-time,remote,senior",161823.91,1.3,Last review cycle: Q2,2023-02-04
+382,Hiro,Rossi,Initech,hiro.rossi382@example.com,Legal,Previously worked at three different startups.,"certified,junior",123179.29,3.2,Last review cycle: Q1,2024-06-22
+383,Omar,Ivanov,Globex,omar.ivanov383@example.com,Legal,Previously worked at three different startups.,"part-time,intern",115656.99,3.6,Last review cycle: Q4,2020-06-18
+384,Kira,Yamada,Soylent,kira.yamada384@example.com,Support,Runs the internal book club.,"certified,contractor,part-time",97508.83,3.2,Last review cycle: Q3,2020-08-15
+385,Maya,Smith,Umbrella Corp,maya.smith385@example.com,Engineering,"The report was marked ""final"" three times.",part-time,-1540.34,4.6,Last review cycle: Q1,2019-04-07
+386,Kira,Smith,Hooli,kira.smith386@example.com,Operations,,"senior,remote",109451.77,1.6,Last review cycle: Q3,2020-10-08
+387,Hiro,Kim,"Smith, Jones & Co.",hiro.kim387@example.com,Operations,,"certified,contractor,senior,lead",90456.89,2.9,Last review cycle: Q4,2024-02-20
+388,Jamal,Smith,Globex,jamal.smith388@example.com,Legal,Enjoys hiking and woodworking on weekends.,"lead,intern,part-time",175234.45,1.5,Last review cycle: Q2,2024-01-21
+389,Maya,Smith,Hooli,maya.smith389@example.com,Operations,Enjoys hiking and woodworking on weekends.,"part-time,junior,lead",115336.23,1.9,Last review cycle: Q1,2021-08-25
+390,Tessa,Andersen,Initech,tessa.andersen390@example.com,Sales,Runs the internal book club.,"intern,junior,part-time",92063.54,2.9,"Flagged for review, see ticket #390, priority ""high""",2015-09-13
+391,Ines,Nguyen,Hooli,ines.nguyen391@example.com,Legal,Runs the internal book club.,"junior,night-shift",123301.46,,,2022-07-21
+392,Sam,Muller,Initech,sam.muller392@example.com,Finance,Enjoys hiking and woodworking on weekends.,"intern,lead,senior",60754.18,2.7,Last review cycle: Q3,2020-04-11
+393,Liu,Andersen,Umbrella Corp,liu.andersen393@example.com,Engineering,"She said ""just ship it"" during standup.","certified,night-shift,junior",106664.88,4.7,Last review cycle: Q2,2018-11-12
+394,Eve,Diallo,Globex,eve.diallo394@example.com,Sales,Enjoys hiking and woodworking on weekends.,"certified,junior",166625.33,4.3,Last review cycle: Q1,2020-12-26
+395,Dana,Kim,Soylent,dana.kim395@example.com,Research,Enjoys hiking and woodworking on weekends.,"contractor,part-time,certified",73532.19,3.1,Last review cycle: Q3,2023-08-20
+396,Eve,Ivanov,"Rivera, Diaz, LLC",eve.ivanov396@example.com,Engineering,,on-site,-1681.28,2.1,Last review cycle: Q3,2015-08-21
+397,Alice,Nguyen,Stark Industries,alice.nguyen397@example.com,Legal,Fluent in four languages.,"senior,remote,on-site",166437.46,3.6,Last review cycle: Q2,2021-09-23
+398,Dana,Johnson,Hooli,dana.johnson398@example.com,Research,,junior,72842.53,4.9,Last review cycle: Q1,2015-04-17
+399,Jamal,Johnson,Soylent,jamal.johnson399@example.com,Research,Previously worked at three different startups.,lead,140803.59,2.4,Last review cycle: Q3,2018-09-09
+400,Bob,Wong,Soylent,bob.wong400@example.com,Operations,"Joined as an intern.
+Promoted after one year.
+Now leads the team.","contractor,junior,lead",170604.54,3.6,Last review cycle: Q1,2021-09-22
+401,Tessa,Yamada,Soylent,tessa.yamada401@example.com,Finance,Previously worked at three different startups.,"intern,on-site",172362.96,2.3,Last review cycle: Q2,2018-11-05
+402,Sam,Rossi,Initech,sam.rossi402@example.com,Finance,Fluent in four languages.,"intern,junior",136872.45,3.3,Last review cycle: Q2,2020-02-18
+403,Rosa,Ivanov,Initech,rosa.ivanov403@example.com,Sales,Fluent in four languages.,"remote,lead",168218.47,2.7,Last review cycle: Q4,2019-08-24
+404,Ines,Garcia,Globex,ines.garcia404@example.com,Finance,Previously worked at three different startups.,"remote,on-site",129784.63,3.4,Last review cycle: Q2,2018-11-01
+405,Liu,Nguyen,"Acme, Inc.",liu.nguyen405@example.com,Research,"The report was marked ""final"" three times.","lead,junior,intern,contractor",111338.57,1.7,"Flagged for review, see ticket #405, priority ""high""",2018-01-14
+406,Alice,Kim,Initech,alice.kim406@example.com,Legal,Previously worked at three different startups.,"senior,junior",174794.45,4.9,Last review cycle: Q4,2020-08-08
+407,Noah,Silva,Hooli,noah.silva407@example.com,Engineering,Runs the internal book club.,"intern,part-time,remote",5.17e-5,2.8,Last review cycle: Q1,2018-09-18
+408,Maya,Ivanov,Hooli,maya.ivanov408@example.com,Engineering,Runs the internal book club.,contractor,85765.11,,Last review cycle: Q4,2019-05-15
+409,Farhan,Silva,Hooli,farhan.silva409@example.com,Operations,Enjoys hiking and woodworking on weekends.,"night-shift,certified",57661.71,3.0,Last review cycle: Q2,2024-12-18
+410,Eve,Silva,Umbrella Corp,eve.silva410@example.com,Legal,Runs the internal book club.,junior,108515.30,4.6,Last review cycle: Q2,2022-02-09
+411,Kira,Ivanov,Stark Industries,kira.ivanov411@example.com,Marketing,Enjoys hiking and woodworking on weekends.,senior,143871.74,3.5,Last review cycle: Q1,2023-12-13
+412,Quinn,Andersen,Soylent,quinn.andersen412@example.com,Marketing,,"remote,junior,lead,on-site",166982.76,4.5,Last review cycle: Q2,2017-03-25
+413,Bob,Silva,Umbrella Corp,bob.silva413@example.com,Operations,"The report was marked ""final"" three times.","on-site,junior,senior,night-shift",179460.74,1.0,Last review cycle: Q3,2015-08-16
+414,Priya,Rossi,"Rivera, Diaz, LLC",priya.rossi414@example.com,Engineering,Previously worked at three different startups.,"certified,night-shift",108523.39,2.8,,2024-10-01
+415,Hiro,Rossi,Hooli,hiro.rossi415@example.com,Operations,,"remote,junior",65755.86,3.6,Last review cycle: Q1,2017-01-22
+416,Sam,Yamada,Umbrella Corp,sam.yamada416@example.com,Operations,Enjoys hiking and woodworking on weekends.,senior,103373.97,1.7,Last review cycle: Q3,2024-11-23
+417,Tessa,Andersen,Soylent,tessa.andersen417@example.com,Marketing,,"remote,senior,on-site",90195.06,4.6,Last review cycle: Q1,2021-09-03
+418,Jamal,Patel,Globex,jamal.patel418@example.com,Marketing,Fluent in four languages.,"part-time,intern,contractor",-3783.32,3.4,Last review cycle: Q1,2024-12-21
+419,Quinn,Nguyen,Stark Industries,quinn.nguyen419@example.com,Research,,"intern,lead,on-site",118554.77,5.0,Last review cycle: Q3,2017-10-19
+420,Priya,Rossi,Soylent,priya.rossi420@example.com,Research,"Joined as an intern.
+Promoted after one year.
+Now leads the team.","on-site,contractor",45221.33,1.1,"Flagged for review, see ticket #420, priority ""high""",2016-12-28
+421,Grace,Diallo,Soylent,grace.diallo421@example.com,Legal,Enjoys hiking and woodworking on weekends.,"lead,part-time,contractor",46581.62,1.8,Last review cycle: Q3,2019-02-10
+422,Jamal,Rossi,Globex,jamal.rossi422@example.com,Support,Enjoys hiking and woodworking on weekends.,"lead,intern,remote",161485.99,1.8,Last review cycle: Q3,2022-08-26
+423,Bob,Wong,"Rivera, Diaz, LLC",bob.wong423@example.com,Marketing,Previously worked at three different startups.,"part-time,lead,night-shift,intern",158983.33,4.7,Last review cycle: Q1,2023-05-19
+424,Kira,Rossi,Initech,kira.rossi424@example.com,Engineering,,"lead,senior,junior",84264.40,1.1,Last review cycle: Q4,2023-03-19
+425,Tessa,Silva,Hooli,tessa.silva425@example.com,Marketing,"She said ""just ship it"" during standup.","lead,remote,on-site",102941.74,,Last review cycle: Q4,2018-06-15
+426,Jamal,Muller,Initech,jamal.muller426@example.com,Operations,Enjoys hiking and woodworking on weekends.,"remote,contractor,senior",107128.37,1.1,Last review cycle: Q4,2023-03-07
+427,Kira,Patel,Umbrella Corp,kira.patel427@example.com,Operations,Previously worked at three different startups.,part-time,139740.42,1.5,Last review cycle: Q1,2022-07-23
+428,Quinn,Nguyen,Umbrella Corp,quinn.nguyen428@example.com,Engineering,Enjoys hiking and woodworking on weekends.,lead,110362.63,1.2,Last review cycle: Q3,2015-10-25
+429,Jamal,Wong,Umbrella Corp,jamal.wong429@example.com,Finance,Previously worked at three different startups.,"on-site,certified",-3129.10,4.1,Last review cycle: Q1,2019-03-06
+430,Ines,Nguyen,Hooli,ines.nguyen430@example.com,Engineering,,contractor,120954.02,3.2,Last review cycle: Q3,2017-12-26
+431,Jamal,Andersen,Initech,jamal.andersen431@example.com,Finance,Enjoys hiking and woodworking on weekends.,"certified,lead,night-shift",52101.67,1.1,Last review cycle: Q1,2016-07-02
+432,Carlos,Silva,"Acme, Inc.",carlos.silva432@example.com,Legal,,"certified,lead,on-site,junior",159441.88,3.9,Last review cycle: Q1,2022-10-05
+433,Carlos,Yamada,Globex,carlos.yamada433@example.com,Research,"His nickname is ""The Closer"" on the sales team.","night-shift,certified,contractor",177642.76,1.6,Last review cycle: Q3,2020-07-06
+434,Kira,Diallo,Soylent,kira.diallo434@example.com,Support,Runs the internal book club.,senior,111546.81,2.4,Last review cycle: Q4,2017-05-25
+435,Liu,Andersen,Hooli,liu.andersen435@example.com,Marketing,Enjoys hiking and woodworking on weekends.,"senior,lead,certified,intern",87296.54,2.8,"Flagged for review, see ticket #435, priority ""high""",2024-07-08
+436,Tessa,Muller,Soylent,tessa.muller436@example.com,Marketing,Runs the internal book club.,lead,74153.34,3.8,Last review cycle: Q4,2021-10-26
+437,Kira,Rossi,Initech,kira.rossi437@example.com,Finance,Enjoys hiking and woodworking on weekends.,"senior,night-shift,lead,on-site",58671.55,2.8,,2019-07-03
+438,Tessa,Nguyen,Umbrella Corp,tessa.nguyen438@example.com,Legal,Runs the internal book club.,senior,75465.65,1.6,Last review cycle: Q1,2017-11-05
+439,Omar,Rossi,Soylent,omar.rossi439@example.com,Operations,,"contractor,certified,lead,junior",124838.70,4.7,Last review cycle: Q3,2021-12-12
+440,Carlos,Andersen,Hooli,carlos.andersen440@example.com,Engineering,"Started in support.
+Moved to engineering in 2021.
+Mentors new hires.","junior,on-site,remote,certified",-4604.30,4.9,Last review cycle: Q1,2023-06-04
+441,Jamal,Yamada,"Acme, Inc.",jamal.yamada441@example.com,Engineering,Runs the internal book club.,"lead,intern,part-time,contractor",105926.61,1.8,Last review cycle: Q2,2022-03-07
+442,Rosa,Silva,Soylent,rosa.silva442@example.com,Support,Previously worked at three different startups.,"junior,certified,remote",55044.44,,Last review cycle: Q1,2017-12-16
+443,Noah,Garcia,Initech,noah.garcia443@example.com,Sales,Runs the internal book club.,"certified,intern,junior,contractor",116318.09,3.2,Last review cycle: Q4,2021-06-08
+444,Farhan,Silva,Hooli,farhan.silva444@example.com,Engineering,Runs the internal book club.,"part-time,on-site",4.29e-4,3.3,Last review cycle: Q1,2015-10-16
+445,Liu,Nguyen,Stark Industries,liu.nguyen445@example.com,Research,"She said ""just ship it"" during standup.","part-time,on-site",110091.09,1.3,Last review cycle: Q1,2018-08-21
+446,Carlos,Wong,Hooli,carlos.wong446@example.com,Operations,Enjoys hiking and woodworking on weekends.,"part-time,remote,night-shift",108564.87,4.6,Last review cycle: Q3,2021-06-26
+447,Jamal,Kim,Globex,jamal.kim447@example.com,Marketing,,"certified,on-site,remote",133102.01,3.3,Last review cycle: Q1,2019-12-20
+448,Alice,Kim,Globex,alice.kim448@example.com,Research,Previously worked at three different startups.,on-site,80287.14,3.5,Last review cycle: Q3,2019-01-24
+449,Dana,Andersen,Hooli,dana.andersen449@example.com,Marketing,Previously worked at three different startups.,"lead,junior,on-site,intern",143108.48,2.9,Last review cycle: Q1,2020-02-05
+450,Tessa,Yamada,"Rivera, Diaz, LLC",tessa.yamada450@example.com,Marketing,Runs the internal book club.,"contractor,night-shift,junior,senior",125886.04,4.4,"Flagged for review, see ticket #450, priority ""high""",2015-11-09
+451,Dana,Smith,Soylent,dana.smith451@example.com,Marketing,Runs the internal book club.,"on-site,night-shift,contractor,part-time",-3734.04,2.6,Last review cycle: Q3,2017-09-28
+452,Noah,Smith,Soylent,noah.smith452@example.com,Operations,Runs the internal book club.,"part-time,remote,senior",173479.70,3.5,Last review cycle: Q4,2024-11-28
+453,Ines,Johnson,Umbrella Corp,ines.johnson453@example.com,Operations,"She said ""just ship it"" during standup.","certified,intern,night-shift",153241.14,4.0,Last review cycle: Q2,2023-06-22
+454,Farhan,Johnson,Stark Industries,farhan.johnson454@example.com,Engineering,Enjoys hiking and woodworking on weekends.,remote,102574.83,3.1,Last review cycle: Q4,2020-04-24
+455,Jamal,Kim,Globex,jamal.kim455@example.com,Finance,Enjoys hiking and woodworking on weekends.,remote,176390.77,3.6,Last review cycle: Q2,2024-11-04
+456,Dana,Nguyen,Soylent,dana.nguyen456@example.com,Marketing,,"senior,junior",80467.00,2.9,Last review cycle: Q1,2022-05-25
+457,Noah,Ivanov,Umbrella Corp,noah.ivanov457@example.com,Support,Previously worked at three different startups.,on-site,153794.83,2.5,Last review cycle: Q3,2015-05-27
+458,Ines,Garcia,Globex,ines.garcia458@example.com,Research,Runs the internal book club.,"certified,intern",69981.90,3.0,Last review cycle: Q2,2023-07-07
+459,Tessa,Wong,"Rivera, Diaz, LLC",tessa.wong459@example.com,Sales,Fluent in four languages.,remote,55208.73,,Last review cycle: Q3,2022-01-16
+460,Eve,Wong,Globex,eve.wong460@example.com,Engineering,"Started in support.
+Moved to engineering in 2021.
+Mentors new hires.","on-site,junior,lead,contractor",125449.64,3.1,,2022-08-14
+461,Maya,Yamada,Hooli,maya.yamada461@example.com,Sales,Previously worked at three different startups.,intern,178581.75,4.3,Last review cycle: Q4,2016-10-18
+462,Liu,Johnson,Soylent,liu.johnson462@example.com,Operations,Enjoys hiking and woodworking on weekends.,lead,-3138.51,4.8,Last review cycle: Q1,2022-05-21
+463,Grace,Garcia,Soylent,grace.garcia463@example.com,Engineering,Previously worked at three different startups.,"intern,senior,lead",113110.50,4.5,Last review cycle: Q4,2018-03-02
+464,Grace,Smith,Soylent,grace.smith464@example.com,Finance,Runs the internal book club.,part-time,135077.07,3.0,Last review cycle: Q4,2015-01-11
+465,Bob,Johnson,Soylent,bob.johnson465@example.com,Engineering,"She said ""just ship it"" during standup.","part-time,night-shift",176612.57,4.5,"Flagged for review, see ticket #465, priority ""high""",2023-03-24
+466,Sam,Muller,Globex,sam.muller466@example.com,Sales,Previously worked at three different startups.,"remote,night-shift,certified,senior",143181.55,1.5,Last review cycle: Q2,2015-05-27
+467,Dana,Patel,Hooli,dana.patel467@example.com,Marketing,Enjoys hiking and woodworking on weekends.,senior,114600.09,4.2,Last review cycle: Q2,2016-04-14
+468,Kira,Diallo,"Wayne, Stark, and Partners",kira.diallo468@example.com,Legal,Enjoys hiking and woodworking on weekends.,"lead,contractor",151991.90,3.4,Last review cycle: Q3,2016-02-09
+469,Eve,Diallo,Initech,eve.diallo469@example.com,Legal,Fluent in four languages.,"night-shift,contractor",174594.57,1.2,Last review cycle: Q1,2024-07-25
+470,Farhan,Smith,Globex,farhan.smith470@example.com,Research,Enjoys hiking and woodworking on weekends.,junior,174659.17,3.8,Last review cycle: Q3,2021-12-26
+471,Priya,Ivanov,Initech,priya.ivanov471@example.com,Marketing,Previously worked at three different startups.,"part-time,night-shift,intern",78495.53,1.7,Last review cycle: Q1,2024-03-23
+472,Priya,Andersen,Stark Industries,priya.andersen472@example.com,Sales,Fluent in four languages.,"intern,remote,contractor",71866.40,4.9,Last review cycle: Q1,2024-06-28
+473,Rosa,Rossi,Soylent,rosa.rossi473@example.com,Finance,"The report was marked ""final"" three times.","on-site,remote",-1774.88,4.2,Last review cycle: Q4,2022-03-06
+474,Bob,Smith,Umbrella Corp,bob.smith474@example.com,Support,Previously worked at three different startups.,"on-site,lead,night-shift,remote",59618.95,1.2,Last review cycle: Q2,2017-01-16
+475,Quinn,Nguyen,Initech,quinn.nguyen475@example.com,Sales,Runs the internal book club.,"intern,contractor,lead",77208.85,1.4,Last review cycle: Q2,2016-04-24
+476,Noah,Yamada,Soylent,noah.yamada476@example.com,Finance,Previously worked at three different startups.,night-shift,126912.92,,Last review cycle: Q1,2021-03-07
+477,Tessa,Patel,"Rivera, Diaz, LLC",tessa.patel477@example.com,Marketing,Fluent in four languages.,"night-shift,contractor",133482.96,4.9,Last review cycle: Q2,2020-03-02
+478,Sam,Smith,Initech,sam.smith478@example.com,Operations,Enjoys hiking and woodworking on weekends.,"night-shift,intern,junior,part-time",93100.64,4.5,Last review cycle: Q2,2024-03-19
+479,Rosa,Yamada,Globex,rosa.yamada479@example.com,Finance,Runs the internal book club.,"contractor,night-shift,part-time,junior",47030.54,2.7,Last review cycle: Q2,2018-06-14
+480,Sam,Muller,Hooli,sam.muller480@example.com,Marketing,"Joined as an intern.
+Promoted after one year.
+Now leads the team.","remote,certified,night-shift,lead",152604.89,1.1,"Flagged for review, see ticket #480, priority ""high""",2023-07-16
+481,Dana,Patel,Initech,dana.patel481@example.com,Research,Enjoys hiking and woodworking on weekends.,intern,8.6e-6,2.4,Last review cycle: Q2,2016-01-16
+482,Jamal,Garcia,Hooli,jamal.garcia482@example.com,Research,,night-shift,109926.49,1.6,Last review cycle: Q4,2017-06-21
+483,Omar,Ivanov,Stark Industries,omar.ivanov483@example.com,Engineering,Enjoys hiking and woodworking on weekends.,"lead,part-time,remote,junior",104626.32,2.1,,2024-09-19
+484,Grace,Diallo,Hooli,grace.diallo484@example.com,Sales,Fluent in four languages.,part-time,-4781.29,3.7,Last review cycle: Q1,2016-07-12
+485,Omar,Andersen,Umbrella Corp,omar.andersen485@example.com,Engineering,"His nickname is ""The Closer"" on the sales team.","part-time,senior",123506.15,4.1,Last review cycle: Q2,2020-04-18
+486,Dana,Wong,"Acme, Inc.",dana.wong486@example.com,Research,Previously worked at three different startups.,"lead,on-site,intern",83800.35,1.3,Last review cycle: Q3,2022-08-17
+487,Quinn,Yamada,Soylent,quinn.yamada487@example.com,Sales,,"night-shift,lead,senior",71369.50,4.5,Last review cycle: Q1,2016-07-06
+488,Jamal,Nguyen,Initech,jamal.nguyen488@example.com,Sales,Fluent in four languages.,junior,114486.02,4.5,Last review cycle: Q1,2019-07-22
+489,Rosa,Garcia,Umbrella Corp,rosa.garcia489@example.com,Research,Runs the internal book club.,"remote,on-site,contractor,certified",48085.13,4.2,Last review cycle: Q3,2021-10-11
+490,Kira,Patel,Soylent,kira.patel490@example.com,Research,Fluent in four languages.,"on-site,junior",155497.48,1.9,Last review cycle: Q3,2019-01-05
+491,Liu,Kim,Initech,liu.kim491@example.com,Research,,"part-time,on-site",70519.27,1.7,Last review cycle: Q2,2017-04-04
+492,Bob,Johnson,Soylent,bob.johnson492@example.com,Marketing,Fluent in four languages.,"junior,contractor,remote",138177.46,4.9,Last review cycle: Q2,2020-08-18
+493,Farhan,Rossi,Globex,farhan.rossi493@example.com,Operations,"She said ""just ship it"" during standup.","night-shift,junior,certified,part-time",66847.46,,Last review cycle: Q3,2019-08-10
+494,Sam,Wong,Hooli,sam.wong494@example.com,Marketing,Runs the internal book club.,"senior,night-shift,remote",64519.26,3.2,Last review cycle: Q3,2015-07-20
+495,Hiro,Patel,"Smith, Jones & Co.",hiro.patel495@example.com,Support,Fluent in four languages.,certified,-3565.25,3.3,"Flagged for review, see ticket #495, priority ""high""",2018-05-07
+496,Alice,Nguyen,Stark Industries,alice.nguyen496@example.com,Research,Enjoys hiking and woodworking on weekends.,"contractor,night-shift,lead,on-site",129710.90,4.8,Last review cycle: Q3,2021-03-23
+497,Noah,Johnson,Umbrella Corp,noah.johnson497@example.com,Legal,Enjoys hiking and woodworking on weekends.,"lead,certified,on-site",181853.31,4.5,Last review cycle: Q1,2018-12-15
+498,Noah,Diallo,Umbrella Corp,noah.diallo498@example.com,Research,Previously worked at three different startups.,"intern,junior,senior,night-shift",74089.73,2.9,Last review cycle: Q3,2016-10-25
+499,Maya,Nguyen,Soylent,maya.nguyen499@example.com,Engineering,Fluent in four languages.,"junior,part-time,night-shift,lead",124508.29,4.7,Last review cycle: Q2,2017-07-10
+500,Rosa,Patel,Umbrella Corp,rosa.patel500@example.com,Engineering,"Started in support.
+Moved to engineering in 2021.
+Mentors new hires.","night-shift,part-time,certified",76432.83,4.2,Last review cycle: Q2,2019-05-21
+501,Priya,Nguyen,Soylent,priya.nguyen501@example.com,Operations,Previously worked at three different startups.,"contractor,remote,senior,intern",83810.38,5.0,Last review cycle: Q1,2024-12-12
+502,Sam,Patel,Umbrella Corp,sam.patel502@example.com,Legal,Runs the internal book club.,lead,116753.62,3.3,Last review cycle: Q3,2017-10-02
+503,Eve,Johnson,Stark Industries,eve.johnson503@example.com,Research,Previously worked at three different startups.,"junior,remote,on-site",95562.88,3.5,Last review cycle: Q3,2015-05-10
+504,Quinn,Wong,"Acme, Inc.",quinn.wong504@example.com,Sales,Previously worked at three different startups.,certified,150367.99,3.2,Last review cycle: Q3,2019-05-22
+505,Liu,Nguyen,Initech,liu.nguyen505@example.com,Support,"She said ""just ship it"" during standup.","part-time,on-site",97221.99,2.9,Last review cycle: Q3,2017-02-07
+506,Eve,Rossi,Initech,eve.rossi506@example.com,Finance,,intern,-2841.97,1.3,,2017-01-16
+507,Liu,Kim,Initech,liu.kim507@example.com,Support,Runs the internal book club.,"junior,on-site,remote",149224.43,1.5,Last review cycle: Q2,2017-12-08
+508,Jamal,Garcia,Initech,jamal.garcia508@example.com,Finance,Enjoys hiking and woodworking on weekends.,"senior,certified,remote,intern",112795.69,2.7,Last review cycle: Q2,2016-01-26
+509,Quinn,Andersen,Soylent,quinn.andersen509@example.com,Engineering,Enjoys hiking and woodworking on weekends.,"remote,senior,on-site",138462.10,4.0,Last review cycle: Q1,2024-04-19
+510,Grace,Garcia,Globex,grace.garcia510@example.com,Support,Enjoys hiking and woodworking on weekends.,"on-site,lead",94308.46,,"Flagged for review, see ticket #510, priority ""high""",2023-12-20
+511,Hiro,Rossi,Globex,hiro.rossi511@example.com,Sales,,part-time,75379.73,1.8,Last review cycle: Q3,2017-09-01
+512,Dana,Muller,Umbrella Corp,dana.muller512@example.com,Research,,"night-shift,senior",70318.80,2.4,Last review cycle: Q4,2021-04-17
+513,Hiro,Silva,"Wayne, Stark, and Partners",hiro.silva513@example.com,Sales,"She said ""just ship it"" during standup.","senior,part-time,junior,contractor",151718.32,3.8,Last review cycle: Q1,2016-06-16
+514,Dana,Silva,Soylent,dana.silva514@example.com,Operations,,"night-shift,contractor,intern",85682.51,4.4,Last review cycle: Q2,2016-08-22
+515,Liu,Garcia,Stark Industries,liu.garcia515@example.com,Engineering,Runs the internal book club.,intern,106328.17,3.6,Last review cycle: Q1,2016-03-13
+516,Maya,Ivanov,Stark Industries,maya.ivanov516@example.com,Sales,Previously worked at three different startups.,lead,181529.05,2.4,Last review cycle: Q4,2016-04-27
+517,Noah,Ivanov,Umbrella Corp,noah.ivanov517@example.com,Research,,"intern,lead,night-shift",-3666.71,4.8,Last review cycle: Q4,2023-05-05
+518,Omar,Nguyen,Umbrella Corp,omar.nguyen518@example.com,Sales,Runs the internal book club.,"contractor,junior,remote,night-shift",6.9e-6,3.0,Last review cycle: Q1,2017-07-20
+519,Kira,Garcia,Hooli,kira.garcia519@example.com,Operations,,senior,137551.28,3.1,Last review cycle: Q4,2022-04-10
+520,Priya,Patel,Hooli,priya.patel520@example.com,Operations,"Relocated from the Austin office.
+Specializes in distributed systems.",remote,183699.62,4.5,Last review cycle: Q1,2021-08-11
+521,Maya,Patel,Globex,maya.patel521@example.com,Research,Enjoys hiking and woodworking on weekends.,"part-time,on-site",168858.03,1.7,Last review cycle: Q4,2017-05-23
+522,Maya,Patel,"Rivera, Diaz, LLC",maya.patel522@example.com,Sales,,"night-shift,part-time,junior,on-site",52803.20,2.1,Last review cycle: Q4,2024-11-12
+523,Jamal,Johnson,Globex,jamal.johnson523@example.com,Engineering,,junior,162170.78,2.4,Last review cycle: Q1,2020-07-04
+524,Noah,Johnson,Soylent,noah.johnson524@example.com,Support,Fluent in four languages.,contractor,79665.95,3.6,Last review cycle: Q1,2016-05-04
+525,Kira,Garcia,Hooli,kira.garcia525@example.com,Engineering,"His nickname is ""The Closer"" on the sales team.",night-shift,137087.49,2.7,"Flagged for review, see ticket #525, priority ""high""",2023-07-09
+526,Alice,Ivanov,Hooli,alice.ivanov526@example.com,Research,Enjoys hiking and woodworking on weekends.,"intern,certified,lead",125155.41,4.2,Last review cycle: Q1,2018-06-16
+527,Quinn,Diallo,Initech,quinn.diallo527@example.com,Support,,"lead,intern,contractor",114573.24,,Last review cycle: Q1,2023-04-10
+528,Ines,Smith,Hooli,ines.smith528@example.com,Operations,Runs the internal book club.,"certified,senior",-3870.83,3.3,Last review cycle: Q3,2019-02-19
+529,Quinn,Patel,Initech,quinn.patel529@example.com,Legal,Fluent in four languages.,on-site,115649.53,2.2,,2023-06-07
+530,Noah,Silva,Hooli,noah.silva530@example.com,Operations,,"part-time,junior,remote,lead",143466.43,4.5,Last review cycle: Q4,2018-11-27
+531,Omar,Kim,"Smith, Jones & Co.",omar.kim531@example.com,Legal,,"lead,night-shift",65684.12,1.6,Last review cycle: Q3,2021-07-11
+532,Carlos,Wong,Soylent,carlos.wong532@example.com,Finance,Fluent in four languages.,"junior,on-site,contractor",101821.23,1.5,Last review cycle: Q2,2015-04-26
+533,Jamal,Patel,Hooli,jamal.patel533@example.com,Research,"His nickname is ""The Closer"" on the sales team.","remote,contractor,junior,night-shift",64100.29,2.0,Last review cycle: Q3,2023-03-21
+534,Bob,Ivanov,Globex,bob.ivanov534@example.com,Research,Enjoys hiking and woodworking on weekends.,lead,129223.96,4.5,Last review cycle: Q4,2020-11-22
+535,Carlos,Silva,Initech,carlos.silva535@example.com,Marketing,Enjoys hiking and woodworking on weekends.,part-time,137990.40,3.3,Last review cycle: Q3,2022-02-08
+536,Tessa,Nguyen,Umbrella Corp,tessa.nguyen536@example.com,Support,,"contractor,intern,certified,senior",59953.96,1.9,Last review cycle: Q3,2022-07-09
+537,Sam,Smith,Hooli,sam.smith537@example.com,Research,Fluent in four languages.,lead,121404.30,2.9,Last review cycle: Q2,2019-03-12
+538,Priya,Ivanov,Umbrella Corp,priya.ivanov538@example.com,Support,Enjoys hiking and woodworking on weekends.,remote,141695.54,4.2,Last review cycle: Q2,2019-09-13
+539,Jamal,Wong,Stark Industries,jamal.wong539@example.com,Support,Enjoys hiking and woodworking on weekends.,"night-shift,intern",-1031.46,4.8,Last review cycle: Q3,2019-02-27
+540,Hiro,Kim,"Acme, Inc.",hiro.kim540@example.com,Finance,"Relocated from the Austin office.
+Specializes in distributed systems.","intern,remote,on-site",166302.24,4.3,"Flagged for review, see ticket #540, priority ""high""",2022-08-24
+541,Noah,Yamada,Stark Industries,noah.yamada541@example.com,Support,Runs the internal book club.,junior,142787.51,3.0,Last review cycle: Q3,2021-10-24
+542,Rosa,Ivanov,Soylent,rosa.ivanov542@example.com,Support,Enjoys hiking and woodworking on weekends.,junior,133221.89,4.2,Last review cycle: Q2,2015-07-07
+543,Jamal,Johnson,Globex,jamal.johnson543@example.com,Sales,Previously worked at three different startups.,"part-time,junior",163574.46,3.7,Last review cycle: Q3,2022-08-28
+544,Eve,Kim,Stark Industries,eve.kim544@example.com,Marketing,,"on-site,contractor,senior",103029.50,,Last review cycle: Q2,2021-07-27
+545,Sam,Muller,Globex,sam.muller545@example.com,Engineering,"The report was marked ""final"" three times.","senior,night-shift",72757.27,3.8,Last review cycle: Q2,2015-07-20
+546,Noah,Andersen,Initech,noah.andersen546@example.com,Operations,Enjoys hiking and woodworking on weekends.,"junior,senior,remote",145601.68,2.7,Last review cycle: Q4,2022-02-08
+547,Grace,Muller,Umbrella Corp,grace.muller547@example.com,Operations,Runs the internal book club.,"junior,intern,contractor,on-site",75179.32,4.3,Last review cycle: Q2,2021-03-14
+548,Eve,Smith,Umbrella Corp,eve.smith548@example.com,Operations,Previously worked at three different startups.,"contractor,lead,night-shift,remote",46444.83,1.5,Last review cycle: Q3,2021-11-07
+549,Maya,Ivanov,"Wayne, Stark, and Partners",maya.ivanov549@example.com,Legal,Enjoys hiking and woodworking on weekends.,part-time,53225.32,2.3,Last review cycle: Q2,2022-06-20
+550,Tessa,Ivanov,Globex,tessa.ivanov550@example.com,Engineering,Fluent in four languages.,"on-site,intern,lead,senior",-4872.23,3.2,Last review cycle: Q2,2019-03-17
+551,Priya,Johnson,Initech,priya.johnson551@example.com,Research,Enjoys hiking and woodworking on weekends.,"part-time,intern,junior",81456.84,2.3,Last review cycle: Q2,2022-05-24
+552,Liu,Silva,Umbrella Corp,liu.silva552@example.com,Operations,,"part-time,lead,intern",169974.05,2.3,,2022-03-18
+553,Omar,Smith,Initech,omar.smith553@example.com,Finance,"She said ""just ship it"" during standup.","junior,remote",110834.65,1.7,Last review cycle: Q4,2021-02-16
+554,Bob,Patel,Stark Industries,bob.patel554@example.com,Support,,"night-shift,certified,senior,intern",145766.95,1.6,Last review cycle: Q3,2016-04-28
+555,Jamal,Garcia,Stark Industries,jamal.garcia555@example.com,Marketing,,"certified,contractor,remote",5.21e-4,1.7,"Flagged for review, see ticket #555, priority ""high""",2016-04-25
+556,Priya,Wong,Umbrella Corp,priya.wong556@example.com,Sales,Enjoys hiking and woodworking on weekends.,"senior,intern,lead",127647.39,4.8,Last review cycle: Q3,2017-01-03
+557,Omar,Yamada,Soylent,omar.yamada557@example.com,Research,Fluent in four languages.,lead,180767.87,3.6,Last review cycle: Q4,2020-12-24
+558,Sam,Garcia,"Smith, Jones & Co.",sam.garcia558@example.com,Finance,Fluent in four languages.,"remote,senior,intern",57957.14,2.0,Last review cycle: Q2,2021-02-01
+559,Grace,Garcia,Soylent,grace.garcia559@example.com,Legal,Fluent in four languages.,"senior,on-site",113718.31,2.7,Last review cycle: Q3,2024-03-12
+560,Dana,Yamada,Hooli,dana.yamada560@example.com,Support,"Joined as an intern.
+Promoted after one year.
+Now leads the team.","night-shift,intern,certified,junior",123827.99,2.7,Last review cycle: Q4,2020-10-06
+561,Noah,Wong,Globex,noah.wong561@example.com,Legal,Enjoys hiking and woodworking on weekends.,"night-shift,contractor,junior",-4722.67,,Last review cycle: Q1,2019-08-14
+562,Carlos,Diallo,Umbrella Corp,carlos.diallo562@example.com,Research,Previously worked at three different startups.,"on-site,contractor",118232.89,2.2,Last review cycle: Q1,2023-02-02
+563,Quinn,Nguyen,Soylent,quinn.nguyen563@example.com,Legal,Enjoys hiking and woodworking on weekends.,"certified,on-site,lead,junior",126979.50,4.1,Last review cycle: Q1,2016-12-22
+564,Omar,Garcia,Soylent,omar.garcia564@example.com,Marketing,Enjoys hiking and woodworking on weekends.,intern,167745.75,2.2,Last review cycle: Q4,2022-10-26
+565,Ines,Johnson,Initech,ines.johnson565@example.com,Marketing,"She said ""just ship it"" during standup.",certified,81304.47,3.7,Last review cycle: Q4,2023-01-01
+566,Maya,Nguyen,Initech,maya.nguyen566@example.com,Engineering,Runs the internal book club.,"intern,night-shift,on-site,part-time",158838.55,3.5,Last review cycle: Q4,2019-02-05
+567,Eve,Smith,"Smith, Jones & Co.",eve.smith567@example.com,Finance,Enjoys hiking and woodworking on weekends.,"remote,contractor",112356.41,1.6,Last review cycle: Q2,2021-11-28
+568,Rosa,Muller,Umbrella Corp,rosa.muller568@example.com,Sales,Runs the internal book club.,"night-shift,intern",48054.36,1.7,Last review cycle: Q2,2022-08-16
+569,Alice,Yamada,Hooli,alice.yamada569@example.com,Research,Previously worked at three different startups.,"on-site,intern",52129.11,1.0,Last review cycle: Q4,2021-08-24
+570,Sam,Andersen,Globex,sam.andersen570@example.com,Operations,Runs the internal book club.,"night-shift,part-time,certified,senior",145000.65,3.1,"Flagged for review, see ticket #570, priority ""high""",2021-10-11
+571,Rosa,Nguyen,Stark Industries,rosa.nguyen571@example.com,Operations,Runs the internal book club.,"senior,night-shift,lead,contractor",142652.02,1.1,Last review cycle: Q3,2018-08-12
+572,Omar,Muller,Hooli,omar.muller572@example.com,Finance,Fluent in four languages.,"junior,on-site,intern,contractor",-4332.32,3.7,Last review cycle: Q3,2022-03-20
+573,Grace,Kim,Stark Industries,grace.kim573@example.com,Sales,"His nickname is ""The Closer"" on the sales team.","junior,contractor",66883.97,3.0,Last review cycle: Q4,2022-05-08
+574,Grace,Rossi,Globex,grace.rossi574@example.com,Engineering,Fluent in four languages.,"lead,junior,part-time",160912.82,4.6,Last review cycle: Q1,2016-06-14
+575,Dana,Andersen,Globex,dana.andersen575@example.com,Finance,,"night-shift,on-site",184112.80,4.1,,2015-09-09
+576,Eve,Yamada,"Smith, Jones & Co.",eve.yamada576@example.com,Sales,Runs the internal book club.,"senior,certified,part-time,intern",123746.20,3.0,Last review cycle: Q2,2016-04-12
+577,Farhan,Ivanov,Stark Industries,farhan.ivanov577@example.com,Operations,Runs the internal book club.,"senior,junior,lead,part-time",159682.51,1.5,Last review cycle: Q2,2022-07-25
+578,Alice,Muller,Umbrella Corp,alice.muller578@example.com,Research,Fluent in four languages.,"senior,on-site",97141.09,,Last review cycle: Q4,2020-11-22
+579,Hiro,Garcia,Initech,hiro.garcia579@example.com,Legal,Previously worked at three different startups.,"intern,certified,night-shift,part-time",117261.74,3.7,Last review cycle: Q1,2022-03-25
+580,Alice,Ivanov,Globex,alice.ivanov580@example.com,Sales,"Relocated from the Austin office.
+Specializes in distributed systems.","intern,junior,certified",53605.57,4.0,Last review cycle: Q2,2024-01-21
+581,Quinn,Kim,Soylent,quinn.kim581@example.com,Legal,,"lead,certified,remote",160780.50,4.6,Last review cycle: Q2,2021-08-21
+582,Grace,Rossi,Stark Industries,grace.rossi582@example.com,Research,Fluent in four languages.,"contractor,on-site,senior,remote",120240.69,2.6,Last review cycle: Q2,2023-09-10
+583,Grace,Nguyen,Hooli,grace.nguyen583@example.com,Operations,Fluent in four languages.,"remote,certified",-4561.28,3.2,Last review cycle: Q3,2018-05-24
+584,Noah,Rossi,Stark Industries,noah.rossi584@example.com,Sales,Enjoys hiking and woodworking on weekends.,"on-site,part-time,lead",62333.82,4.0,Last review cycle: Q1,2022-05-19
+585,Alice,Patel,"Acme, Inc.",alice.patel585@example.com,Support,"The report was marked ""final"" three times.","lead,on-site",84834.97,4.1,"Flagged for review, see ticket #585, priority ""high""",2024-11-05
+586,Maya,Rossi,Globex,maya.rossi586@example.com,Finance,Fluent in four languages.,"lead,night-shift",58718.30,3.8,Last review cycle: Q4,2016-02-02
+587,Noah,Garcia,Initech,noah.garcia587@example.com,Research,Runs the internal book club.,lead,139755.14,2.6,Last review cycle: Q4,2019-10-16
+588,Noah,Patel,Stark Industries,noah.patel588@example.com,Research,Runs the internal book club.,"junior,part-time",62797.36,3.8,Last review cycle: Q2,2023-09-04
+589,Grace,Patel,Globex,grace.patel589@example.com,Research,Previously worked at three different startups.,"senior,intern,certified",61921.30,3.3,Last review cycle: Q1,2023-03-04
+590,Liu,Kim,Umbrella Corp,liu.kim590@example.com,Support,Fluent in four languages.,"remote,junior,part-time,intern",127547.39,1.2,Last review cycle: Q3,2019-04-06
+591,Priya,Smith,Hooli,priya.smith591@example.com,Sales,Fluent in four languages.,remote,103460.52,3.3,Last review cycle: Q4,2020-07-16
+592,Tessa,Garcia,Hooli,tessa.garcia592@example.com,Marketing,Runs the internal book club.,"night-shift,junior,lead,remote",7.4e-4,3.5,Last review cycle: Q4,2018-07-11
+593,Rosa,Smith,Stark Industries,rosa.smith593@example.com,Research,"His nickname is ""The Closer"" on the sales team.",junior,144009.21,3.3,Last review cycle: Q3,2023-11-04
+594,Rosa,Nguyen,"Smith, Jones & Co.",rosa.nguyen594@example.com,Finance,,"night-shift,part-time",-4587.46,1.5,Last review cycle: Q2,2015-05-26
+595,Grace,Muller,Globex,grace.muller595@example.com,Research,,"intern,remote,night-shift",165676.41,,Last review cycle: Q1,2020-07-06
+596,Noah,Smith,Soylent,noah.smith596@example.com,Support,Fluent in four languages.,senior,182170.06,3.2,Last review cycle: Q3,2017-03-09
+597,Carlos,Garcia,Soylent,carlos.garcia597@example.com,Operations,Previously worked at three different startups.,certified,179557.27,1.7,Last review cycle: Q1,2019-07-04
+598,Kira,Garcia,Umbrella Corp,kira.garcia598@example.com,Legal,Fluent in four languages.,"senior,remote,contractor,certified",150298.72,3.3,,2022-09-25
+599,Quinn,Silva,Umbrella Corp,quinn.silva599@example.com,Sales,Enjoys hiking and woodworking on weekends.,"night-shift,part-time,intern",54164.15,1.1,Last review cycle: Q2,2015-05-18
+600,Sam,Wong,Initech,sam.wong600@example.com,Sales,"Started in support.
+Moved to engineering in 2021.
+Mentors new hires.","on-site,intern",107437.52,4.4,"Flagged for review, see ticket #600, priority ""high""",2023-04-26
+601,Eve,Johnson,Initech,eve.johnson601@example.com,Marketing,,"part-time,night-shift,remote,certified",158770.12,4.8,Last review cycle: Q3,2017-01-02
+602,Priya,Kim,Stark Industries,priya.kim602@example.com,Operations,Runs the internal book club.,"contractor,part-time,on-site",51367.86,4.0,Last review cycle: Q1,2019-02-13
+603,Dana,Yamada,"Wayne, Stark, and Partners",dana.yamada603@example.com,Marketing,Runs the internal book club.,"certified,part-time",179038.40,2.3,Last review cycle: Q3,2019-12-15
+604,Ines,Muller,Umbrella Corp,ines.muller604@example.com,Support,Previously worked at three different startups.,"certified,lead,remote,part-time",63721.60,4.7,Last review cycle: Q4,2015-01-22
+605,Farhan,Silva,Soylent,farhan.silva605@example.com,Research,"The report was marked ""final"" three times.",senior,-3154.60,4.6,Last review cycle: Q4,2016-06-27
+606,Maya,Yamada,Soylent,maya.yamada606@example.com,Support,Previously worked at three different startups.,senior,109776.95,4.7,Last review cycle: Q4,2015-04-24
+607,Alice,Diallo,Stark Industries,alice.diallo607@example.com,Operations,Fluent in four languages.,"senior,on-site",158178.03,1.9,Last review cycle: Q4,2020-01-09
+608,Priya,Ivanov,Globex,priya.ivanov608@example.com,Finance,Previously worked at three different startups.,"senior,on-site,night-shift,certified",122249.93,3.6,Last review cycle: Q2,2016-10-05
+609,Carlos,Garcia,Hooli,carlos.garcia609@example.com,Operations,Previously worked at three different startups.,"contractor,remote,on-site",140295.25,4.5,Last review cycle: Q1,2021-11-22
+610,Bob,Yamada,Soylent,bob.yamada610@example.com,Support,Runs the internal book club.,"senior,part-time,night-shift",114380.46,3.1,Last review cycle: Q1,2018-01-09
+611,Noah,Rossi,Umbrella Corp,noah.rossi611@example.com,Research,Enjoys hiking and woodworking on weekends.,"contractor,lead,senior,on-site",158074.21,5.0,Last review cycle: Q2,2021-02-08
+612,Grace,Garcia,"Wayne, Stark, and Partners",grace.garcia612@example.com,Support,Enjoys hiking and woodworking on weekends.,remote,112195.30,,Last review cycle: Q1,2024-11-11
+613,Ines,Muller,Soylent,ines.muller613@example.com,Sales,"She said ""just ship it"" during standup.","remote,lead,contractor",177096.66,4.1,Last review cycle: Q4,2016-11-15
+614,Sam,Nguyen,Globex,sam.nguyen614@example.com,Sales,Enjoys hiking and woodworking on weekends.,"lead,senior,junior,remote",173676.21,2.8,Last review cycle: Q3,2024-11-14
+615,Carlos,Nguyen,Hooli,carlos.nguyen615@example.com,Engineering,Enjoys hiking and woodworking on weekends.,"intern,certified,senior",131422.28,2.6,"Flagged for review, see ticket #615, priority ""high""",2024-11-20
+616,Alice,Patel,Soylent,alice.patel616@example.com,Legal,Runs the internal book club.,lead,-3603.69,3.7,Last review cycle: Q1,2022-09-11
+617,Sam,Muller,Globex,sam.muller617@example.com,Sales,Enjoys hiking and woodworking on weekends.,certified,155518.30,1.8,Last review cycle: Q2,2023-05-12
+618,Noah,Patel,Initech,noah.patel618@example.com,Research,Previously worked at three different startups.,"remote,certified",62875.31,3.3,Last review cycle: Q3,2019-10-18
+619,Eve,Garcia,Umbrella Corp,eve.garcia619@example.com,Research,,"on-site,lead,remote",117475.28,3.6,Last review cycle: Q2,2015-04-17
+620,Rosa,Yamada,Soylent,rosa.yamada620@example.com,Engineering,"Relocated from the Austin office.
+Specializes in distributed systems.","contractor,certified",154936.93,2.4,Last review cycle: Q4,2022-10-23
+621,Kira,Yamada,"Wayne, Stark, and Partners",kira.yamada621@example.com,Support,Runs the internal book club.,"junior,senior,night-shift",167654.77,4.6,,2022-04-01
+622,Hiro,Ivanov,Soylent,hiro.ivanov622@example.com,Finance,,"contractor,night-shift",147842.06,4.8,Last review cycle: Q3,2021-04-13
+623,Farhan,Yamada,Umbrella Corp,farhan.yamada623@example.com,Engineering,Enjoys hiking and woodworking on weekends.,lead,49202.46,1.5,Last review cycle: Q3,2022-04-21
+624,Sam,Diallo,Globex,sam.diallo624@example.com,Support,Enjoys hiking and woodworking on weekends.,"contractor,on-site",69380.53,4.5,Last review cycle: Q2,2020-09-08
+625,Farhan,Muller,Initech,farhan.muller625@example.com,Engineering,"His nickname is ""The Closer"" on the sales team.",remote,161402.40,1.5,Last review cycle: Q1,2020-04-10
+626,Omar,Muller,Umbrella Corp,omar.muller626@example.com,Support,Previously worked at three different startups.,"senior,certified,junior,part-time",156285.74,1.8,Last review cycle: Q4,2020-06-20
+627,Noah,Wong,Globex,noah.wong627@example.com,Finance,,"part-time,on-site",-4158.35,2.3,Last review cycle: Q1,2019-03-28
+628,Quinn,Andersen,Initech,quinn.andersen628@example.com,Research,Enjoys hiking and woodworking on weekends.,"certified,senior,junior,on-site",99336.22,4.5,Last review cycle: Q3,2022-09-15
+629,Farhan,Johnson,Hooli,farhan.johnson629@example.com,Support,Runs the internal book club.,"night-shift,on-site,intern,lead",8.37e-4,,Last review cycle: Q1,2018-04-07
+630,Omar,Yamada,"Rivera, Diaz, LLC",omar.yamada630@example.com,Finance,Previously worked at three different startups.,"intern,certified,junior",175969.85,2.5,"Flagged for review, see ticket #630, priority ""high""",2023-02-05
+631,Carlos,Kim,Hooli,carlos.kim631@example.com,Research,Fluent in four languages.,"certified,remote",110135.44,3.5,Last review cycle: Q4,2022-08-14
+632,Noah,Johnson,Umbrella Corp,noah.johnson632@example.com,Research,Fluent in four languages.,"remote,junior,night-shift,senior",82187.48,1.3,Last review cycle: Q1,2019-09-17
+633,Rosa,Wong,Umbrella Corp,rosa.wong633@example.com,Sales,"She said ""just ship it"" during standup.",senior,54988.81,1.2,Last review cycle: Q2,2020-04-22
+634,Kira,Kim,Stark Industries,kira.kim634@example.com,Operations,Fluent in four languages.,"certified,junior",184776.71,4.0,Last review cycle: Q3,2015-05-10
+635,Liu,Diallo,Soylent,liu.diallo635@example.com,Legal,,night-shift,136572.74,5.0,Last review cycle: Q2,2021-04-08
+636,Grace,Patel,Hooli,grace.patel636@example.com,Finance,,"night-shift,lead,senior,junior",163412.23,2.7,Last review cycle: Q4,2018-08-15
+637,Rosa,Smith,Initech,rosa.smith637@example.com,Support,,"on-site,remote",114972.03,3.6,Last review cycle: Q3,2020-04-14
+638,Noah,Wong,Stark Industries,noah.wong638@example.com,Legal,,"lead,remote,part-time",-4688.58,1.6,Last review cycle: Q3,2024-11-26
+639,Tessa,Andersen,"Rivera, Diaz, LLC",tessa.andersen639@example.com,Legal,Previously worked at three different startups.,"senior,part-time,intern,certified",111468.87,2.3,Last review cycle: Q4,2019-02-06
+640,Dana,Wong,Globex,dana.wong640@example.com,Marketing,"Started in support.
+Moved to engineering in 2021.
+Mentors new hires.","remote,junior,contractor,certified",172588.34,2.5,Last review cycle: Q2,2018-05-22
+641,Quinn,Nguyen,Globex,quinn.nguyen641@example.com,Research,Fluent in four languages.,junior,90748.09,4.6,Last review cycle: Q4,2017-02-05
+642,Rosa,Silva,Stark Industries,rosa.silva642@example.com,Research,Enjoys hiking and woodworking on weekends.,"contractor,junior,certified,part-time",105508.09,3.8,Last review cycle: Q4,2017-10-19
+643,Jamal,Andersen,Hooli,jamal.andersen643@example.com,Finance,Runs the internal book club.,"contractor,remote,junior",107402.42,4.3,Last review cycle: Q2,2023-06-19
+644,Priya,Patel,Hooli,priya.patel644@example.com,Research,Enjoys hiking and woodworking on weekends.,on-site,135481.88,4.7,,2020-12-27
+645,Jamal,Silva,Soylent,jamal.silva645@example.com,Marketing,"She said ""just ship it"" during standup.","certified,intern",109095.94,4.6,"Flagged for review, see ticket #645, priority ""high""",2017-12-19
+646,Dana,Silva,Initech,dana.silva646@example.com,Engineering,Previously worked at three different startups.,"part-time,on-site,senior",142726.16,,Last review cycle: Q2,2022-07-25
+647,Rosa,Nguyen,Globex,rosa.nguyen647@example.com,Support,Enjoys hiking and woodworking on weekends.,"intern,night-shift,junior",80387.33,3.0,Last review cycle: Q4,2015-02-21
+648,Omar,Silva,"Rivera, Diaz, LLC",omar.silva648@example.com,Support,Previously worked at three different startups.,"remote,certified,on-site,part-time",144273.94,1.5,Last review cycle: Q4,2022-08-03
+649,Carlos,Rossi,Stark Industries,carlos.rossi649@example.com,Finance,Runs the internal book club.,"night-shift,on-site",-4366.25,1.7,Last review cycle: Q1,2024-02-06
+650,Jamal,Nguyen,Initech,jamal.nguyen650@example.com,Legal,Enjoys hiking and woodworking on weekends.,on-site,66489.51,2.4,Last review cycle: Q2,2015-11-18
+651,Grace,Patel,Stark Industries,grace.patel651@example.com,Engineering,,intern,141648.54,2.8,Last review cycle: Q1,2015-07-25
+652,Grace,Muller,Initech,grace.muller652@example.com,Support,Previously worked at three different startups.,remote,104035.58,5.0,Last review cycle: Q3,2018-11-22
+653,Carlos,Muller,Stark Industries,carlos.muller653@example.com,Sales,"She said ""just ship it"" during standup.","remote,intern",116750.01,4.3,Last review cycle: Q3,2023-11-07
+654,Tessa,Muller,Soylent,tessa.muller654@example.com,Legal,Enjoys hiking and woodworking on weekends.,"contractor,senior",94920.69,1.7,Last review cycle: Q4,2020-01-13
+655,Grace,Patel,Globex,grace.patel655@example.com,Finance,Fluent in four languages.,"remote,senior,contractor",102553.56,4.1,Last review cycle: Q4,2016-12-18
+656,Sam,Garcia,Globex,sam.garcia656@example.com,Operations,,"intern,junior,lead",69546.35,4.0,Last review cycle: Q3,2022-02-11
+657,Alice,Andersen,"Rivera, Diaz, LLC",alice.andersen657@example.com,Research,,"part-time,remote",77564.83,3.5,Last review cycle: Q1,2019-04-24
+658,Noah,Diallo,Hooli,noah.diallo658@example.com,Finance,Enjoys hiking and woodworking on weekends.,junior,97433.31,2.2,Last review cycle: Q2,2021-04-21
+659,Bob,Muller,Stark Industries,bob.muller659@example.com,Research,Fluent in four languages.,"on-site,lead",135104.29,4.0,Last review cycle: Q4,2019-01-08
+660,Kira,Johnson,Initech,kira.johnson660@example.com,Finance,"Started in support.
+Moved to engineering in 2021.
+Mentors new hires.",contractor,-4205.81,3.8,"Flagged for review, see ticket #660, priority ""high""",2018-10-28
+661,Maya,Rossi,Initech,maya.rossi661@example.com,Support,Runs the internal book club.,senior,166781.34,1.3,Last review cycle: Q2,2015-11-05
+662,Grace,Garcia,Initech,grace.garcia662@example.com,Sales,,"contractor,part-time",55943.03,3.9,Last review cycle: Q3,2017-12-07
+663,Hiro,Silva,Hooli,hiro.silva663@example.com,Marketing,Previously worked at three different startups.,"on-site,night-shift,contractor",83060.51,,Last review cycle: Q4,2016-06-13
+664,Maya,Garcia,Soylent,maya.garcia664@example.com,Research,Runs the internal book club.,"junior,night-shift,remote,intern",98398.70,4.4,Last review cycle: Q3,2024-09-05
+665,Rosa,Ivanov,Umbrella Corp,rosa.ivanov665@example.com,Marketing,"His nickname is ""The Closer"" on the sales team.","on-site,night-shift,certified,contractor",123699.89,2.9,Last review cycle: Q3,2017-12-16
+666,Grace,Garcia,"Smith, Jones & Co.",grace.garcia666@example.com,Finance,Enjoys hiking and woodworking on weekends.,"night-shift,intern,part-time",8.52e-4,2.5,Last review cycle: Q4,2019-11-19
+667,Carlos,Silva,Globex,carlos.silva667@example.com,Engineering,Runs the internal book club.,"contractor,intern",178993.56,4.1,,2020-09-23
+668,Priya,Wong,Stark Industries,priya.wong668@example.com,Support,Enjoys hiking and woodworking on weekends.,"intern,contractor,part-time,night-shift",49831.06,4.3,Last review cycle: Q1,2017-05-20
+669,Omar,Wong,Umbrella Corp,omar.wong669@example.com,Marketing,Previously worked at three different startups.,"remote,senior",152936.11,3.6,Last review cycle: Q4,2021-12-19
+670,Carlos,Rossi,Soylent,carlos.rossi670@example.com,Finance,Previously worked at three different startups.,"on-site,certified,intern,part-time",88117.04,2.6,Last review cycle: Q1,2016-11-19
+671,Liu,Yamada,Umbrella Corp,liu.yamada671@example.com,Marketing,Previously worked at three different startups.,"on-site,remote,junior,intern",-2966.89,1.4,Last review cycle: Q4,2023-07-21
+672,Jamal,Ivanov,Initech,jamal.ivanov672@example.com,Legal,Previously worked at three different startups.,"junior,certified,contractor",113105.98,3.0,Last review cycle: Q1,2022-10-27
+673,Grace,Garcia,Globex,grace.garcia673@example.com,Finance,"The report was marked ""final"" three times.","contractor,on-site",182612.60,4.5,Last review cycle: Q4,2024-02-28
+674,Farhan,Nguyen,Globex,farhan.nguyen674@example.com,Operations,Runs the internal book club.,on-site,53996.74,1.1,Last review cycle: Q2,2022-08-22
+675,Dana,Smith,"Wayne, Stark, and Partners",dana.smith675@example.com,Engineering,Enjoys hiking and woodworking on weekends.,senior,74549.57,4.2,"Flagged for review, see ticket #675, priority ""high""",2021-10-17
+676,Ines,Patel,Umbrella Corp,ines.patel676@example.com,Research,,"lead,certified,part-time,junior",159358.61,4.8,Last review cycle: Q4,2021-10-02
+677,Liu,Yamada,Globex,liu.yamada677@example.com,Support,Enjoys hiking and woodworking on weekends.,"intern,junior,remote,on-site",62205.24,3.1,Last review cycle: Q2,2020-08-20
+678,Priya,Rossi,Stark Industries,priya.rossi678@example.com,Legal,Previously worked at three different startups.,lead,47328.24,2.4,Last review cycle: Q1,2020-11-15
+679,Hiro,Andersen,Soylent,hiro.andersen679@example.com,Research,,lead,104908.28,4.7,Last review cycle: Q4,2016-12-13
+680,Jamal,Andersen,Stark Industries,jamal.andersen680@example.com,Finance,"Joined as an intern.
+Promoted after one year.
+Now leads the team.",junior,114709.51,,Last review cycle: Q1,2019-11-18
+681,Omar,Garcia,Globex,omar.garcia681@example.com,Research,Runs the internal book club.,"contractor,certified",68860.62,4.8,Last review cycle: Q1,2016-07-23
+682,Alice,Garcia,Soylent,alice.garcia682@example.com,Support,Fluent in four languages.,"on-site,night-shift",-4806.02,3.7,Last review cycle: Q2,2023-11-24
+683,Priya,Nguyen,Initech,priya.nguyen683@example.com,Support,,lead,97781.45,3.9,Last review cycle: Q4,2023-07-26
+684,Hiro,Muller,"Smith, Jones & Co.",hiro.muller684@example.com,Operations,Fluent in four languages.,senior,57479.52,4.0,Last review cycle: Q2,2016-10-12
+685,Eve,Yamada,Soylent,eve.yamada685@example.com,Support,"The report was marked ""final"" three times.",on-site,53663.89,3.1,Last review cycle: Q4,2021-06-25
+686,Liu,Diallo,Hooli,liu.diallo686@example.com,Marketing,,"senior,intern",46286.39,4.4,Last review cycle: Q3,2017-05-27
+687,Hiro,Patel,Initech,hiro.patel687@example.com,Research,,"junior,remote,lead",88244.80,5.0,Last review cycle: Q1,2019-12-19
+688,Priya,Wong,Soylent,priya.wong688@example.com,Finance,Fluent in four languages.,"remote,lead,junior,intern",145347.28,4.4,Last review cycle: Q2,2015-03-28
+689,Priya,Ivanov,Umbrella Corp,priya.ivanov689@example.com,Legal,Previously worked at three different startups.,part-time,99919.98,2.7,Last review cycle: Q4,2020-07-13
+690,Carlos,Rossi,Umbrella Corp,carlos.rossi690@example.com,Operations,Previously worked at three different startups.,"senior,junior,lead,intern",155778.85,4.5,,2015-12-10
+691,Omar,Wong,Hooli,omar.wong691@example.com,Marketing,Previously worked at three different startups.,"night-shift,on-site,junior,senior",75539.11,4.0,Last review cycle: Q1,2020-12-28
+692,Sam,Nguyen,Soylent,sam.nguyen692@example.com,Marketing,Runs the internal book club.,"remote,senior",94781.74,2.9,Last review cycle: Q1,2016-09-21
+693,Kira,Andersen,"Acme, Inc.",kira.andersen693@example.com,Legal,"The report was marked ""final"" three times.","contractor,remote,senior,night-shift",-2586.58,2.2,Last review cycle: Q2,2021-12-26
+694,Carlos,Diallo,Stark Industries,carlos.diallo694@example.com,Research,Runs the internal book club.,"night-shift,lead,remote",61800.05,1.3,Last review cycle: Q4,2023-04-01
+695,Sam,Andersen,Umbrella Corp,sam.andersen695@example.com,Research,Enjoys hiking and woodworking on weekends.,"intern,night-shift",184993.59,3.8,Last review cycle: Q3,2024-03-04
+696,Kira,Nguyen,Soylent,kira.nguyen696@example.com,Marketing,Enjoys hiking and woodworking on weekends.,"part-time,certified,night-shift,remote",117646.16,3.3,Last review cycle: Q1,2018-11-04
+697,Farhan,Yamada,Globex,farhan.yamada697@example.com,Marketing,,"lead,senior,remote,part-time",125511.34,,Last review cycle: Q2,2016-09-09
+698,Bob,Nguyen,Hooli,bob.nguyen698@example.com,Sales,Fluent in four languages.,"part-time,junior,intern",181794.43,3.6,Last review cycle: Q2,2019-01-17
+699,Jamal,Wong,Initech,jamal.wong699@example.com,Research,,"lead,part-time,certified,on-site",120349.33,1.8,Last review cycle: Q1,2015-04-02
+700,Grace,Garcia,Initech,grace.garcia700@example.com,Operations,"Joined as an intern.
+Promoted after one year.
+Now leads the team.","certified,lead",83835.40,3.9,Last review cycle: Q4,2016-09-09
+701,Ines,Silva,Soylent,ines.silva701@example.com,Marketing,Runs the internal book club.,on-site,139713.59,4.8,Last review cycle: Q2,2023-04-03
+702,Ines,Wong,"Wayne, Stark, and Partners",ines.wong702@example.com,Finance,,"intern,junior",89290.45,4.2,Last review cycle: Q4,2015-10-08
+703,Carlos,Kim,Hooli,carlos.kim703@example.com,Sales,Enjoys hiking and woodworking on weekends.,"senior,lead,certified,junior",8.27e-5,1.6,Last review cycle: Q2,2019-01-04
+704,Maya,Muller,Globex,maya.muller704@example.com,Legal,Enjoys hiking and woodworking on weekends.,"part-time,on-site",-3355.31,4.2,Last review cycle: Q1,2023-06-23
+705,Sam,Yamada,Hooli,sam.yamada705@example.com,Operations,"His nickname is ""The Closer"" on the sales team.",remote,68904.64,4.8,"Flagged for review, see ticket #705, priority ""high""",2021-03-12
+706,Rosa,Rossi,Soylent,rosa.rossi706@example.com,Legal,,"on-site,remote",141132.17,3.9,Last review cycle: Q2,2017-07-19
+707,Ines,Smith,Stark Industries,ines.smith707@example.com,Support,Previously worked at three different startups.,"night-shift,junior,certified,part-time",156785.65,3.0,Last review cycle: Q3,2021-09-23
+708,Hiro,Kim,Umbrella Corp,hiro.kim708@example.com,Sales,Runs the internal book club.,"senior,certified,part-time",147193.42,4.8,Last review cycle: Q2,2024-01-03
+709,Jamal,Rossi,Globex,jamal.rossi709@example.com,Research,Runs the internal book club.,"night-shift,certified",117101.61,5.0,Last review cycle: Q1,2021-01-20
+710,Grace,Yamada,Stark Industries,grace.yamada710@example.com,Engineering,Runs the internal book club.,"contractor,part-time,remote",130032.30,4.9,Last review cycle: Q2,2017-02-12
+711,Eve,Rossi,"Smith, Jones & Co.",eve.rossi711@example.com,Support,Runs the internal book club.,"intern,junior,lead,remote",92314.20,3.7,Last review cycle: Q1,2019-05-16
+712,Jamal,Kim,Globex,jamal.kim712@example.com,Finance,,"contractor,on-site,remote,certified",169949.15,4.4,Last review cycle: Q1,2020-01-20
+713,Omar,Johnson,Umbrella Corp,omar.johnson713@example.com,Operations,"She said ""just ship it"" during standup.",lead,169627.48,1.7,,2020-01-04
+714,Noah,Patel,Globex,noah.patel714@example.com,Finance,,"intern,senior",172835.28,,Last review cycle: Q1,2017-11-09
+715,Hiro,Patel,Umbrella Corp,hiro.patel715@example.com,Legal,Fluent in four languages.,"intern,junior,on-site",-1434.78,2.8,Last review cycle: Q4,2017-03-12
+716,Noah,Smith,Stark Industries,noah.smith716@example.com,Support,Previously worked at three different startups.,contractor,84885.97,1.5,Last review cycle: Q4,2020-01-06
+717,Grace,Patel,Globex,grace.patel717@example.com,Operations,Runs the internal book club.,"part-time,night-shift,junior,certified",150152.59,4.1,Last review cycle: Q4,2023-12-24
+718,Maya,Garcia,Globex,maya.garcia718@example.com,Sales,Enjoys hiking and woodworking on weekends.,"junior,lead",115000.13,4.1,Last review cycle: Q2,2015-11-27
+719,Kira,Silva,Soylent,kira.silva719@example.com,Engineering,Runs the internal book club.,"on-site,night-shift,senior",151525.99,2.0,Last review cycle: Q2,2023-03-08
+720,Ines,Diallo,"Wayne, Stark, and Partners",ines.diallo720@example.com,Sales,"Started in support.
+Moved to engineering in 2021.
+Mentors new hires.","intern,contractor",111345.00,4.1,"Flagged for review, see ticket #720, priority ""high""",2016-12-24
+721,Quinn,Andersen,Initech,quinn.andersen721@example.com,Marketing,,"contractor,senior",63521.41,1.2,Last review cycle: Q2,2017-07-01
+722,Tessa,Muller,Globex,tessa.muller722@example.com,Sales,Runs the internal book club.,"part-time,on-site,contractor,senior",92064.90,2.9,Last review cycle: Q4,2015-05-04
+723,Ines,Johnson,Umbrella Corp,ines.johnson723@example.com,Operations,Runs the internal book club.,"lead,remote",70445.23,1.0,Last review cycle: Q3,2018-05-16
+724,Ines,Andersen,Soylent,ines.andersen724@example.com,Sales,Previously worked at three different startups.,"night-shift,lead,part-time",87609.94,1.4,Last review cycle: Q1,2023-03-11
+725,Liu,Ivanov,Stark Industries,liu.ivanov725@example.com,Support,"The report was marked ""final"" three times.","contractor,on-site,certified",126805.81,1.3,Last review cycle: Q1,2017-11-24
+726,Tessa,Nguyen,Hooli,tessa.nguyen726@example.com,Engineering,Previously worked at three different startups.,"night-shift,senior",-1299.52,3.2,Last review cycle: Q3,2019-12-16
+727,Grace,Rossi,Globex,grace.rossi727@example.com,Marketing,Previously worked at three different startups.,"intern,part-time",144624.44,4.6,Last review cycle: Q3,2020-08-21
+728,Dana,Silva,Soylent,dana.silva728@example.com,Sales,Runs the internal book club.,junior,128881.51,3.8,Last review cycle: Q2,2019-01-19
+729,Bob,Diallo,"Rivera, Diaz, LLC",bob.diallo729@example.com,Finance,Runs the internal book club.,junior,106284.29,3.0,Last review cycle: Q4,2021-10-09
+730,Grace,Garcia,Initech,grace.garcia730@example.com,Engineering,,"certified,remote",168081.70,4.2,Last review cycle: Q4,2023-12-24
+731,Quinn,Kim,Initech,quinn.kim731@example.com,Operations,Fluent in four languages.,"part-time,senior,junior",76350.12,,Last review cycle: Q2,2019-01-21
+732,Eve,Kim,Umbrella Corp,eve.kim732@example.com,Marketing,Enjoys hiking and woodworking on weekends.,"contractor,part-time",61265.88,3.6,Last review cycle: Q3,2020-02-23
+733,Rosa,Kim,Soylent,rosa.kim733@example.com,Marketing,"The report was marked ""final"" three times.","lead,remote,part-time",160350.45,1.9,Last review cycle: Q3,2017-05-01
+734,Rosa,Wong,Stark Industries,rosa.wong734@example.com,Sales,Runs the internal book club.,"certified,part-time,contractor",159358.58,1.9,Last review cycle: Q3,2018-10-21
+735,Maya,Garcia,Initech,maya.garcia735@example.com,Research,Runs the internal book club.,"junior,night-shift,senior",114434.56,2.8,"Flagged for review, see ticket #735, priority ""high""",2017-04-19
+736,Priya,Ivanov,Stark Industries,priya.ivanov736@example.com,Marketing,Fluent in four languages.,on-site,67808.61,1.7,,2021-11-20
+737,Grace,Nguyen,Globex,grace.nguyen737@example.com,Marketing,Runs the internal book club.,"night-shift,intern",-1400.94,3.1,Last review cycle: Q1,2024-02-13
+738,Maya,Smith,"Smith, Jones & Co.",maya.smith738@example.com,Sales,Enjoys hiking and woodworking on weekends.,"contractor,senior",82471.91,4.8,Last review cycle: Q1,2015-02-18
+739,Kira,Yamada,Initech,kira.yamada739@example.com,Sales,Previously worked at three different startups.,"certified,night-shift,junior,part-time",91445.88,1.6,Last review cycle: Q1,2023-12-09
+740,Rosa,Nguyen,Globex,rosa.nguyen740@example.com,Engineering,"Joined as an intern.
+Promoted after one year.
+Now leads the team.","senior,part-time,intern",2.13e-6,1.1,Last review cycle: Q4,2021-03-12
+741,Jamal,Muller,Stark Industries,jamal.muller741@example.com,Legal,Enjoys hiking and woodworking on weekends.,"junior,senior,contractor,remote",178905.31,2.1,Last review cycle: Q1,2024-06-04
+742,Liu,Nguyen,Hooli,liu.nguyen742@example.com,Engineering,Previously worked at three different startups.,"intern,part-time",91878.17,1.7,Last review cycle: Q4,2017-11-22
+743,Jamal,Andersen,Umbrella Corp,jamal.andersen743@example.com,Operations,Enjoys hiking and woodworking on weekends.,"night-shift,lead,on-site",158500.72,3.8,Last review cycle: Q1,2015-03-25
+744,Eve,Johnson,Soylent,eve.johnson744@example.com,Marketing,Runs the internal book club.,"senior,certified,intern,lead",83986.66,1.4,Last review cycle: Q2,2017-07-12
+745,Kira,Patel,Soylent,kira.patel745@example.com,Legal,"The report was marked ""final"" three times.","certified,lead,junior,intern",177164.24,4.7,Last review cycle: Q4,2021-09-16
+746,Rosa,Rossi,Hooli,rosa.rossi746@example.com,Research,,"intern,senior",126334.95,2.7,Last review cycle: Q2,2016-04-12
+747,Alice,Muller,"Wayne, Stark, and Partners",alice.muller747@example.com,Engineering,,"junior,senior,remote,certified",95520.20,4.4,Last review cycle: Q2,2019-08-05
+748,Rosa,Silva,Initech,rosa.silva748@example.com,Finance,Previously worked at three different startups.,junior,-1468.94,,Last review cycle: Q2,2021-12-01
+749,Noah,Johnson,Stark Industries,noah.johnson749@example.com,Engineering,Enjoys hiking and woodworking on weekends.,night-shift,162241.21,4.5,Last review cycle: Q1,2017-06-05
+750,Carlos,Muller,Globex,carlos.muller750@example.com,Sales,,"junior,certified,night-shift,lead",64615.74,3.1,"Flagged for review, see ticket #750, priority ""high""",2019-08-14
+751,Kira,Patel,Umbrella Corp,kira.patel751@example.com,Engineering,Enjoys hiking and woodworking on weekends.,"remote,certified",129584.30,1.7,Last review cycle: Q2,2015-07-27
+752,Noah,Wong,Hooli,noah.wong752@example.com,Research,Fluent in four languages.,"contractor,intern,junior",83055.87,1.4,Last review cycle: Q4,2017-12-07
+753,Maya,Andersen,Initech,maya.andersen753@example.com,Engineering,"His nickname is ""The Closer"" on the sales team.","part-time,senior",159318.24,2.9,Last review cycle: Q3,2021-07-06
+754,Bob,Diallo,Stark Industries,bob.diallo754@example.com,Support,Runs the internal book club.,"on-site,senior",59616.01,2.5,Last review cycle: Q3,2015-04-10
+755,Farhan,Rossi,Globex,farhan.rossi755@example.com,Sales,Previously worked at three different startups.,on-site,71284.13,1.8,Last review cycle: Q1,2018-05-03
+756,Sam,Andersen,"Rivera, Diaz, LLC",sam.andersen756@example.com,Engineering,Enjoys hiking and woodworking on weekends.,lead,58049.53,2.2,Last review cycle: Q3,2019-07-17
+757,Grace,Johnson,Stark Industries,grace.johnson757@example.com,Legal,Fluent in four languages.,"senior,lead",102020.12,4.0,Last review cycle: Q1,2023-03-01
+758,Sam,Diallo,Soylent,sam.diallo758@example.com,Legal,,on-site,67571.22,3.7,Last review cycle: Q1,2016-12-08
+759,Grace,Diallo,Stark Industries,grace.diallo759@example.com,Marketing,Previously worked at three different startups.,"night-shift,junior,lead",-2163.37,3.5,,2021-01-23
+760,Maya,Muller,Hooli,maya.muller760@example.com,Finance,"Started in support.
+Moved to engineering in 2021.
+Mentors new hires.",junior,124366.12,5.0,Last review cycle: Q1,2015-03-25
+761,Jamal,Rossi,Soylent,jamal.rossi761@example.com,Sales,Enjoys hiking and woodworking on weekends.,"lead,junior,on-site,senior",54542.66,3.3,Last review cycle: Q3,2016-02-06
+762,Omar,Kim,Umbrella Corp,omar.kim762@example.com,Research,Runs the internal book club.,"senior,night-shift",50542.97,4.4,Last review cycle: Q4,2021-10-22
+763,Eve,Patel,Hooli,eve.patel763@example.com,Support,,"lead,senior,intern",115831.94,2.1,Last review cycle: Q1,2024-11-02
+764,Hiro,Ivanov,Initech,hiro.ivanov764@example.com,Engineering,Enjoys hiking and woodworking on weekends.,"intern,junior,certified",164536.09,1.9,Last review cycle: Q4,2016-06-15
+765,Omar,Wong,"Smith, Jones & Co.",omar.wong765@example.com,Research,"She said ""just ship it"" during standup.","senior,intern",152550.33,,"Flagged for review, see ticket #765, priority ""high""",2018-07-11
+766,Carlos,Johnson,Hooli,carlos.johnson766@example.com,Support,Runs the internal book club.,"night-shift,senior",83972.51,1.2,Last review cycle: Q2,2022-03-21
+767,Grace,Johnson,Hooli,grace.johnson767@example.com,Engineering,Runs the internal book club.,lead,155538.28,4.9,Last review cycle: Q2,2015-04-28
+768,Alice,Diallo,Umbrella Corp,alice.diallo768@example.com,Legal,Fluent in four languages.,"senior,junior",54696.27,2.6,Last review cycle: Q3,2022-07-17
+769,Grace,Wong,Initech,grace.wong769@example.com,Operations,Enjoys hiking and woodworking on weekends.,intern,92882.68,4.0,Last review cycle: Q2,2018-06-14
+770,Priya,Patel,Stark Industries,priya.patel770@example.com,Marketing,Runs the internal book club.,"certified,intern,remote",-3243.63,4.6,Last review cycle: Q2,2016-12-22
+771,Sam,Andersen,Umbrella Corp,sam.andersen771@example.com,Marketing,Fluent in four languages.,junior,170510.16,4.7,Last review cycle: Q4,2020-02-26
+772,Noah,Kim,Soylent,noah.kim772@example.com,Engineering,Previously worked at three different startups.,"certified,senior,remote,part-time",149399.06,1.8,Last review cycle: Q2,2024-07-07
+773,Liu,Muller,Stark Industries,liu.muller773@example.com,Finance,"The report was marked ""final"" three times.",lead,158929.11,1.1,Last review cycle: Q3,2023-02-23
+774,Priya,Wong,"Rivera, Diaz, LLC",priya.wong774@example.com,Research,Runs the internal book club.,"lead,part-time,intern",118243.78,4.1,Last review cycle: Q1,2017-08-14
+775,Liu,Garcia,Hooli,liu.garcia775@example.com,Marketing,Runs the internal book club.,"on-site,intern,certified,lead",131852.71,4.7,Last review cycle: Q1,2016-02-03
+776,Alice,Andersen,Globex,alice.andersen776@example.com,Legal,Runs the internal book club.,night-shift,115470.61,4.2,Last review cycle: Q3,2021-04-08
+777,Omar,Rossi,Globex,omar.rossi777@example.com,Legal,Previously worked at three different startups.,"senior,lead,night-shift,contractor",8.26e-4,3.8,Last review cycle: Q4,2015-06-26
+778,Hiro,Rossi,Umbrella Corp,hiro.rossi778@example.com,Operations,Fluent in four languages.,"intern,contractor,remote",171026.22,2.7,Last review cycle: Q1,2015-03-26
+779,Liu,Yamada,Umbrella Corp,liu.yamada779@example.com,Support,Previously worked at three different startups.,"contractor,part-time,intern,senior",131277.51,2.6,Last review cycle: Q1,2024-07-05
+780,Maya,Ivanov,Soylent,maya.ivanov780@example.com,Marketing,"Relocated from the Austin office.
+Specializes in distributed systems.","intern,contractor",58940.91,4.2,"Flagged for review, see ticket #780, priority ""high""",2023-02-21
+781,Sam,Diallo,Stark Industries,sam.diallo781@example.com,Legal,Fluent in four languages.,"lead,contractor",-1373.02,1.1,Last review cycle: Q1,2024-03-01
+782,Tessa,Ivanov,Hooli,tessa.ivanov782@example.com,Sales,Runs the internal book club.,junior,182677.99,,,2020-03-08
+783,Hiro,Kim,"Acme, Inc.",hiro.kim783@example.com,Finance,Runs the internal book club.,"remote,on-site,senior",175896.63,3.5,Last review cycle: Q1,2016-08-20
+784,Dana,Nguyen,Umbrella Corp,dana.nguyen784@example.com,Marketing,Fluent in four languages.,"senior,certified",114194.31,2.4,Last review cycle: Q2,2021-02-16
+785,Alice,Silva,Soylent,alice.silva785@example.com,Sales,"The report was marked ""final"" three times.",contractor,141227.10,2.5,Last review cycle: Q3,2022-03-06
+786,Jamal,Smith,Stark Industries,jamal.smith786@example.com,Marketing,,senior,181628.22,5.0,Last review cycle: Q4,2024-10-18
+787,Alice,Garcia,Globex,alice.garcia787@example.com,Operations,Previously worked at three different startups.,part-time,48225.34,3.0,Last review cycle: Q2,2018-06-04
+788,Grace,Smith,Initech,grace.smith788@example.com,Support,Previously worked at three different startups.,junior,82462.67,2.9,Last review cycle: Q1,2020-12-18
+789,Jamal,Patel,Soylent,jamal.patel789@example.com,Research,,"contractor,on-site,junior,senior",141188.04,4.5,Last review cycle: Q3,2021-02-19
+790,Sam,Kim,Initech,sam.kim790@example.com,Marketing,Runs the internal book club.,"night-shift,intern,on-site,part-time",89624.82,1.4,Last review cycle: Q4,2021-04-19
+791,Liu,Johnson,Soylent,liu.johnson791@example.com,Sales,Previously worked at three different startups.,part-time,80428.91,2.6,Last review cycle: Q3,2021-01-04
+792,Farhan,Diallo,"Rivera, Diaz, LLC",farhan.diallo792@example.com,Support,Previously worked at three different startups.,"contractor,senior,certified",-3627.82,2.5,Last review cycle: Q3,2016-01-11
+793,Alice,Ivanov,Initech,alice.ivanov793@example.com,Support,"His nickname is ""The Closer"" on the sales team.","contractor,part-time,senior",98982.72,3.4,Last review cycle: Q2,2016-09-09
+794,Tessa,Diallo,Hooli,tessa.diallo794@example.com,Sales,Runs the internal book club.,"lead,certified,contractor,senior",51952.36,3.0,Last review cycle: Q1,2019-07-04
+795,Dana,Patel,Hooli,dana.patel795@example.com,Marketing,Fluent in four languages.,"contractor,remote,on-site,part-time",135113.33,4.4,"Flagged for review, see ticket #795, priority ""high""",2015-08-10
+796,Eve,Yamada,Globex,eve.yamada796@example.com,Legal,,lead,135268.59,1.3,Last review cycle: Q1,2021-12-10
+797,Ines,Johnson,Soylent,ines.johnson797@example.com,Support,Enjoys hiking and woodworking on weekends.,"night-shift,remote,intern",86782.13,4.9,Last review cycle: Q4,2016-06-20
+798,Dana,Smith,Globex,dana.smith798@example.com,Finance,Enjoys hiking and woodworking on weekends.,"senior,lead",165594.43,3.9,Last review cycle: Q2,2017-02-07
+799,Liu,Yamada,Stark Industries,liu.yamada799@example.com,Engineering,Enjoys hiking and woodworking on weekends.,"remote,senior,certified",177600.28,,Last review cycle: Q1,2019-06-23
+800,Tessa,Diallo,Umbrella Corp,tessa.diallo800@example.com,Legal,"Started in support.
+Moved to engineering in 2021.
+Mentors new hires.","junior,night-shift",61786.20,2.3,Last review cycle: Q2,2024-07-21
+801,Omar,Wong,"Acme, Inc.",omar.wong801@example.com,Sales,,"night-shift,on-site,lead,intern",147321.04,1.9,Last review cycle: Q3,2019-12-03
+802,Liu,Rossi,Stark Industries,liu.rossi802@example.com,Finance,Previously worked at three different startups.,senior,181047.13,1.2,Last review cycle: Q1,2018-08-27
+803,Maya,Muller,Globex,maya.muller803@example.com,Research,Fluent in four languages.,"certified,part-time",-3055.71,2.3,Last review cycle: Q3,2022-11-05
+804,Quinn,Nguyen,Initech,quinn.nguyen804@example.com,Marketing,Fluent in four languages.,"night-shift,part-time,contractor,intern",101028.69,1.3,Last review cycle: Q4,2017-11-10
+805,Sam,Wong,Initech,sam.wong805@example.com,Sales,"His nickname is ""The Closer"" on the sales team.",senior,78678.74,4.6,,2017-05-01
+806,Priya,Wong,Umbrella Corp,priya.wong806@example.com,Research,Fluent in four languages.,part-time,56769.35,2.7,Last review cycle: Q2,2021-09-14
+807,Quinn,Johnson,Soylent,quinn.johnson807@example.com,Engineering,Fluent in four languages.,"senior,remote,intern",147480.23,2.7,Last review cycle: Q3,2018-07-06
+808,Tessa,Kim,Hooli,tessa.kim808@example.com,Research,Runs the internal book club.,remote,135488.28,4.8,Last review cycle: Q2,2016-01-02
+809,Sam,Kim,Globex,sam.kim809@example.com,Finance,,on-site,76705.10,3.5,Last review cycle: Q4,2021-07-04
+810,Hiro,Ivanov,"Rivera, Diaz, LLC",hiro.ivanov810@example.com,Operations,Previously worked at three different startups.,"contractor,lead",134165.89,3.8,"Flagged for review, see ticket #810, priority ""high""",2019-12-01
+811,Dana,Garcia,Stark Industries,dana.garcia811@example.com,Research,Fluent in four languages.,"junior,lead",140401.95,1.7,Last review cycle: Q3,2022-03-01
+812,Priya,Silva,Globex,priya.silva812@example.com,Support,Previously worked at three different startups.,"senior,junior,remote",128160.72,4.9,Last review cycle: Q1,2022-04-16
+813,Dana,Smith,Hooli,dana.smith813@example.com,Engineering,"The report was marked ""final"" three times.","contractor,part-time,junior",150698.95,4.1,Last review cycle: Q1,2019-12-11
+814,Omar,Patel,Hooli,omar.patel814@example.com,Support,Fluent in four languages.,"on-site,lead,night-shift,remote",7.62e-5,3.8,Last review cycle: Q4,2016-05-22
+815,Quinn,Ivanov,Initech,quinn.ivanov815@example.com,Engineering,Runs the internal book club.,"junior,lead",114696.51,2.0,Last review cycle: Q4,2020-04-24
+816,Carlos,Muller,Stark Industries,carlos.muller816@example.com,Legal,Enjoys hiking and woodworking on weekends.,"part-time,night-shift,junior",82143.31,,Last review cycle: Q3,2020-07-19
+817,Noah,Kim,Initech,noah.kim817@example.com,Operations,Enjoys hiking and woodworking on weekends.,"certified,senior,intern",156346.61,3.3,Last review cycle: Q3,2019-02-01
+818,Priya,Wong,Soylent,priya.wong818@example.com,Marketing,Previously worked at three different startups.,"certified,part-time,junior",87510.38,2.2,Last review cycle: Q3,2015-08-02
+819,Grace,Kim,"Smith, Jones & Co.",grace.kim819@example.com,Sales,Runs the internal book club.,"remote,intern,lead",137435.46,1.0,Last review cycle: Q3,2017-06-10
+820,Quinn,Wong,Globex,quinn.wong820@example.com,Marketing,"Started in support.
+Moved to engineering in 2021.
+Mentors new hires.","junior,contractor,intern",126931.48,1.3,Last review cycle: Q2,2015-08-12
+821,Hiro,Diallo,Soylent,hiro.diallo821@example.com,Legal,Runs the internal book club.,on-site,173827.18,3.4,Last review cycle: Q2,2024-07-22
+822,Kira,Diallo,Stark Industries,kira.diallo822@example.com,Marketing,Previously worked at three different startups.,"junior,intern,contractor",87148.72,1.3,Last review cycle: Q4,2023-03-13
+823,Noah,Nguyen,Hooli,noah.nguyen823@example.com,Marketing,Runs the internal book club.,"part-time,lead,night-shift",94587.14,2.9,Last review cycle: Q4,2022-01-18
+824,Alice,Diallo,Globex,alice.diallo824@example.com,Legal,Previously worked at three different startups.,"contractor,part-time,lead",62818.48,3.2,Last review cycle: Q3,2015-07-05
+825,Maya,Wong,Soylent,maya.wong825@example.com,Engineering,"The report was marked ""final"" three times.","remote,senior,certified,junior",-4319.58,3.6,"Flagged for review, see ticket #825, priority ""high""",2020-10-04
+826,Jamal,Andersen,Stark Industries,jamal.andersen826@example.com,Research,Fluent in four languages.,senior,148666.21,3.7,Last review cycle: Q1,2018-09-05
+827,Rosa,Ivanov,Initech,rosa.ivanov827@example.com,Research,Previously worked at three different startups.,"on-site,certified",145679.89,4.7,Last review cycle: Q4,2024-12-07
+828,Dana,Nguyen,"Acme, Inc.",dana.nguyen828@example.com,Engineering,,part-time,58560.91,1.8,,2022-01-27
+829,Quinn,Patel,Globex,quinn.patel829@example.com,Legal,Enjoys hiking and woodworking on weekends.,"intern,night-shift,junior",159837.93,4.4,Last review cycle: Q3,2024-11-15
+830,Tessa,Nguyen,Initech,tessa.nguyen830@example.com,Legal,Enjoys hiking and woodworking on weekends.,"junior,contractor",68908.57,4.0,Last review cycle: Q2,2022-08-10
+831,Jamal,Wong,Hooli,jamal.wong831@example.com,Sales,Runs the internal book club.,"on-site,intern,part-time",142671.38,1.4,Last review cycle: Q4,2021-03-01
+832,Jamal,Patel,Hooli,jamal.patel832@example.com,Sales,Runs the internal book club.,certified,87386.62,3.6,Last review cycle: Q4,2015-06-05
+833,Omar,Ivanov,Umbrella Corp,omar.ivanov833@example.com,Research,"She said ""just ship it"" during standup.","lead,part-time",164817.54,,Last review cycle: Q2,2020-12-17
+834,Maya,Rossi,Initech,maya.rossi834@example.com,Sales,Previously worked at three different startups.,"certified,lead,night-shift",145125.53,4.1,Last review cycle: Q3,2019-07-03
+835,Priya,Silva,Hooli,priya.silva835@example.com,Research,Previously worked at three different startups.,"junior,lead,part-time",126829.05,4.3,Last review cycle: Q1,2015-01-28
+836,Farhan,Muller,Stark Industries,farhan.muller836@example.com,Sales,Enjoys hiking and woodworking on weekends.,"night-shift,lead,contractor,intern",-4234.22,3.9,Last review cycle: Q2,2016-03-24
+837,Maya,Diallo,"Smith, Jones & Co.",maya.diallo837@example.com,Legal,Enjoys hiking and woodworking on weekends.,"senior,remote,certified",106813.98,2.5,Last review cycle: Q1,2017-06-04
+838,Omar,Silva,Stark Industries,omar.silva838@example.com,Marketing,,"contractor,on-site",113754.42,3.7,Last review cycle: Q2,2018-12-06
+839,Noah,Yamada,Globex,noah.yamada839@example.com,Finance,,senior,73495.55,4.2,Last review cycle: Q1,2020-07-19
+840,Rosa,Yamada,Umbrella Corp,rosa.yamada840@example.com,Sales,"Joined as an intern.
+Promoted after one year.
+Now leads the team.","contractor,certified,night-shift,on-site",94294.85,3.5,"Flagged for review, see ticket #840, priority ""high""",2023-03-26
+841,Carlos,Patel,Stark Industries,carlos.patel841@example.com,Legal,Runs the internal book club.,certified,55940.13,4.1,Last review cycle: Q3,2016-02-16
+842,Hiro,Smith,Globex,hiro.smith842@example.com,Support,Previously worked at three different startups.,"on-site,intern,lead",54513.39,4.5,Last review cycle: Q3,2016-09-19
+843,Hiro,Yamada,Soylent,hiro.yamada843@example.com,Operations,,part-time,142652.51,1.4,Last review cycle: Q4,2019-11-01
+844,Bob,Johnson,Umbrella Corp,bob.johnson844@example.com,Legal,Previously worked at three different startups.,"remote,junior,contractor",121592.23,3.9,Last review cycle: Q1,2018-08-03
+845,Sam,Andersen,Umbrella Corp,sam.andersen845@example.com,Engineering,"She said ""just ship it"" during standup.","certified,senior,night-shift,part-time",82871.18,1.2,Last review cycle: Q1,2022-09-08
+846,Liu,Silva,"Wayne, Stark, and Partners",liu.silva846@example.com,Research,Previously worked at three different startups.,remote,48689.53,4.1,Last review cycle: Q2,2023-10-28
+847,Maya,Wong,Hooli,maya.wong847@example.com,Engineering,Runs the internal book club.,intern,-4062.73,3.8,Last review cycle: Q4,2021-09-05
+848,Dana,Patel,Hooli,dana.patel848@example.com,Sales,Fluent in four languages.,"contractor,lead,intern",173529.60,2.0,Last review cycle: Q1,2024-01-08
+849,Noah,Ivanov,Globex,noah.ivanov849@example.com,Engineering,Previously worked at three different startups.,senior,52931.64,2.8,Last review cycle: Q3,2015-06-12
+850,Tessa,Wong,Umbrella Corp,tessa.wong850@example.com,Finance,Previously worked at three different startups.,"night-shift,senior,part-time,remote",80027.84,,Last review cycle: Q2,2022-12-24
